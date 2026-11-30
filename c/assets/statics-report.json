@@ -1,0 +1,197 @@
+{
+  "sprite_bytes": 1888,
+  "upper_platform": {
+    "y": 89,
+    "height": 2
+  },
+  "poses": [
+    {
+      "name": "snake",
+      "frame": 2,
+      "x": 220,
+      "y": 620,
+      "scale": 0.25,
+      "render_scale": [
+        1,
+        1.25
+      ],
+      "anchor": "feet",
+      "ink_threshold": 64,
+      "paper_points": [
+        [
+          164,
+          38
+        ],
+        [
+          181,
+          43
+        ]
+      ],
+      "screen_bounds": [
+        79,
+        157,
+        32,
+        24
+      ],
+      "bytes": 272
+    },
+    {
+      "name": "dog",
+      "frame": 3,
+      "x": 340,
+      "y": 620,
+      "scale": 0.25,
+      "screen_bounds": [
+        129,
+        161,
+        24,
+        16
+      ],
+      "bytes": 160
+    },
+    {
+      "name": "platform",
+      "frame": 6,
+      "x": 315,
+      "y": 535,
+      "scale": 0.25,
+      "screen_bounds": [
+        117,
+        137,
+        24,
+        8
+      ],
+      "bytes": 112
+    },
+    {
+      "name": "platform_phase_1",
+      "frame": 4,
+      "x": 395,
+      "y": 535,
+      "scale": 0.25,
+      "screen_bounds": [
+        153,
+        137,
+        16,
+        8
+      ],
+      "bytes": 80
+    },
+    {
+      "name": "friend",
+      "frame": 7,
+      "x": 550,
+      "y": 525,
+      "scale": 0.25,
+      "ink_threshold": 48,
+      "screen_bounds": [
+        218,
+        133,
+        32,
+        32
+      ],
+      "bytes": 336
+    },
+    {
+      "name": "friend_platform_rest",
+      "frame": 9,
+      "x": 510,
+      "y": 595,
+      "scale": 0.25,
+      "screen_bounds": [
+        201,
+        153,
+        24,
+        8
+      ],
+      "bytes": 112
+    },
+    {
+      "name": "key",
+      "frame": 0,
+      "x": 170,
+      "y": 650,
+      "scale": 0.25,
+      "screen_bounds": [
+        57,
+        170,
+        24,
+        24
+      ],
+      "bytes": 208
+    },
+    {
+      "name": "sword",
+      "frame": 10,
+      "x": 580,
+      "y": 380,
+      "scale": 0.25,
+      "screen_bounds": [
+        230,
+        92,
+        16,
+        24
+      ],
+      "bytes": 144
+    },
+    {
+      "name": "skull",
+      "frame": 16,
+      "x": 48,
+      "y": 295,
+      "scale": 0.3,
+      "screen_bounds": [
+        2,
+        69,
+        24,
+        16
+      ],
+      "bytes": 160
+    },
+    {
+      "name": "platform_phase_2",
+      "frame": 5,
+      "x": 425,
+      "y": 555,
+      "scale": 0.25,
+      "initially_visible": false,
+      "screen_bounds": [
+        165,
+        142,
+        16,
+        8
+      ],
+      "bytes": 80
+    },
+    {
+      "name": "friend_platform_extended",
+      "frame": 8,
+      "x": 520,
+      "y": 610,
+      "scale": 0.25,
+      "initially_visible": false,
+      "screen_bounds": [
+        205,
+        157,
+        24,
+        8
+      ],
+      "bytes": 112
+    },
+    {
+      "name": "key_on_lock",
+      "frame": 1,
+      "x": 540,
+      "y": 110,
+      "scale": 0.2,
+      "initially_visible": false,
+      "screen_bounds": [
+        218,
+        21,
+        16,
+        16
+      ],
+      "bytes": 112
+    }
+  ]
+}

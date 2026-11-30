@@ -1,0 +1,26 @@
+{
+  "group_ink_thresholds": {
+    "hero": 48,
+    "monkey": 110
+  },
+  "group_offsets": {},
+  "pose_offsets": {},
+  "labels": {
+    "hero.faces.gameA": {"text": "GAME A", "x": 3, "y": 3}
+  },
+  "icons": {
+    "hero.faces.face1": {"name": "heart", "x": 34, "y": 3},
+    "hero.faces.face2": {"name": "heart", "x": 42, "y": 3},
+    "hero.faces.face3": {"name": "heart", "x": 50, "y": 3}
+  },
+  "group_render_scales": {
+    "monkey": [0.9, 1.25],
+    "monkey_arms": [0.9, 1.25]
+  },
+  "features": {
+    "enemies.monkey.left": {"eyes": [[149,196],[194,190]], "ink_lines": [[[129,243],[233,226]], [[133,274],[209,274]]]},
+    "enemies.monkey.middle": {"eyes": [[90,203],[127,198]], "ink_lines": [[[72,241],[176,239]], [[109,263],[194,263]]]},
+    "enemies.monkey.right": {"eyes": [[137,224],[176,220]], "ink_lines": [[[111,256],[204,247]], [[135,278],[190,278]]]},
+    "enemies.monkeyArm.rightAngry": {"render_scale": [0.9, 1]}
+  }
+}
