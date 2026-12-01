@@ -84,6 +84,37 @@ int main(void) {
                 input.selection = 0;
                 game_update(&game, &input, GAME_TRANSITION_MS, &effects);
             }
+        } else if (request == 248) {
+            game.locks = 0;
+        } else if (request >= 249) {
+            game.await_release = 0;
+            game.hero.state = HERO_POS17;
+            game.hero.floor = 2;
+            game.hero.has_key = game.hero.has_sword = 1;
+            game.hero.item_pose = SWORD_POS17;
+            enemies_change_floor(&game.enemies, 2);
+            if (request == 252) game.enemies.balls[1] = BALL_HTTOPSCREENRIGHT0;
+            else game.enemies.balls[0] = BALL_HTTOPSCREENRIGHT1;
+            if (request == 254) {
+                game.hero.state = HERO_POS18;
+                game.hero.automatic_ticks = 80;
+                game.hero.fast_ticks = 24;
+                game.enemies.balls[0] = BALL_HTTOPSCREENRIGHT2;
+            } else if (request == 255) game.hero.state = HERO_POS21;
+            input.selection = 0;
+            input.buttons = request == 251 || request == 255 ? BUTTON_RIGHT : BUTTON_LEFT;
+            if (request == 250 || request == 253) {
+                input.buttons = BUTTON_ACTION;
+                game_update(&game, &input, 20, &effects);
+                if (request == 253) {
+                    game.enemies.balls[0] = BALL_HTTOPSCREENRIGHT2;
+                    input.buttons = BUTTON_LEFT;
+                    game_update(&game, &input, 20, &effects);
+                }
+            } else if (request == 254) {
+                input.buttons = 0;
+                game_update(&game, &input, 10, &effects);
+            } else game_update(&game, &input, request == 252 ? 250 : 20, &effects);
         }
         platform_draw(&game);
     }

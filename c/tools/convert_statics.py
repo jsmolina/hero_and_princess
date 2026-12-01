@@ -6,6 +6,7 @@ import json
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 from tiny_font import rasterize_label, rasterize_icon
+from editable_graphics import paint_upper_platform, upper_platform_ink, read_sprite
 
 FRAME_WIDTH, FRAME_HEIGHT, SHEET_COLUMNS = 315, 406, 9
 SOURCE_WIDTH, SOURCE_HEIGHT = 600, 680
@@ -66,8 +67,22 @@ def encode_mask2(black, opaque):
     return data
 
 
-def rasterize_pose(sheet, pose):
-    """Use one scale/anchor/mask conversion for runtime statics and the reset view."""
+def append_mask2(pool, data):
+    """Share identical bytes while retaining every sprite's complete guards."""
+    guard = bytes((255, 0) * 8)
+    assert data[:16] == data[-16:] == guard
+    start = pool.find(data)
+    if start < 0:
+        overlap = min(len(pool), len(data))
+        while overlap and pool[-overlap:] != data[:overlap]:
+            overlap -= 1
+        start = len(pool) - overlap
+        pool.extend(data[overlap:])
+    return start + 16
+
+
+def rasterize_source_pose(sheet, pose):
+    """Import the Phaser artwork once; normal builds read editable native PNGs."""
     if 'pixel_label' in pose:
         return rasterize_label(pose['pixel_label'])
     if 'pixel_icon' in pose:
@@ -134,7 +149,6 @@ def rasterize_pose(sheet, pose):
 def export_statics(root, build_dir, background, c_array):
     assets = root / "c/assets"
     poses = json.loads((assets / "source/statics.json").read_text())
-    sheet = Image.open(root / "public/assets/spritesheet_others.png").convert("RGBA")
     scene = background.convert("RGBA")
     layer = Image.new("RGBA", scene.size)
     upper_platform = json.loads((assets / "source/upper-platform.json").read_text())
@@ -142,8 +156,12 @@ def export_statics(root, build_dir, background, c_array):
     assert platform_height > 0 and 0 <= platform_y < platform_y + platform_height <= 192
     assert platform_y // 8 == (platform_y + platform_height - 1) // 8
     for image in (scene, layer):
-        ImageDraw.Draw(image).rectangle((0, platform_y, 255, platform_y + platform_height - 1), fill="black")
+        paint_upper_platform(image)
     arrays, definitions, report = [], [], []
+    # Share the previous sprite's trailing guard with the next leading guard,
+    # just as the world artwork does. No runtime decoding buffer is required.
+    guard = bytes((255, 0) * 8)
+    pixels = bytearray(guard)
     header = ["#ifndef HP_STATICS_GRAPHICS_H", "#define HP_STATICS_GRAPHICS_H",
               "#include <stdint.h>", f"#define STATIC_COUNT {len(poses)}",
               "enum { " + ", ".join("STATIC_" + p["name"].upper() for p in poses) + " };",
@@ -154,11 +172,11 @@ def export_statics(root, build_dir, background, c_array):
               f"#define UPPER_PLATFORM_ROW {platform_y // 8}",
               "extern const uint8_t upper_platform_ink[8];",
               "extern const StaticPose static_poses[STATIC_COUNT];"]
-    platform_ink = [255 if platform_y % 8 <= row < platform_y % 8 + platform_height else 0 for row in range(8)]
+    platform_ink = upper_platform_ink()
     arrays.append(c_array("upper_platform_ink", platform_ink))
     byte_count = 0
     for pose in poses:
-        black, opaque, x, y = rasterize_pose(sheet, pose)
+        black, opaque, x, y = read_sprite(pose)
         height, width = black.shape
         ink_y, ink_x = np.where(black)
         # Cell-alignment padding may extend beyond the last row; JSP clips it.
@@ -172,15 +190,16 @@ def export_statics(root, build_dir, background, c_array):
             layer.alpha_composite(sprite, (x, y))
         data = encode_mask2(black, opaque)
         byte_count += len(data)
-        name = "static_" + pose["name"]
-        arrays.append(c_array(name, list(data)))
-        definitions.append(f"    {{ {name} + 16, {x}, {y}, {height // 8}, {width // 8} }}")
+        offset = append_mask2(pixels, data)
+        definitions.append(f"    {{ static_pixels + {offset}, {x}, {y}, {height // 8}, {width // 8} }}")
         report.append({**pose, "screen_bounds": [x, y, width, height], "bytes": len(data)})
     header.append("#endif\n")
+    arrays.append(c_array('static_pixels', list(pixels)))
     (build_dir / "statics_graphics.h").write_text("\n".join(header))
     (build_dir / "statics_graphics.c").write_text(
         '#include "statics_graphics.h"\n\n' + "\n".join(arrays) +
         "\nconst StaticPose static_poses[STATIC_COUNT] = {\n" + ",\n".join(definitions) + "\n};\n")
     layer.save(assets / "preview/statics-layer.png")
-    (assets / "statics-report.json").write_text(json.dumps({"sprite_bytes": byte_count, "upper_platform": upper_platform, "poses": report}, indent=2) + "\n")
+    (assets / "statics-report.json").write_text(json.dumps({"sprite_bytes": len(pixels),
+        "shared_guard_bytes": byte_count - len(pixels), "upper_platform": upper_platform, "poses": report}, indent=2) + "\n")
     return scene.convert("1")

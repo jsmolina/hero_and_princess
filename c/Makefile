@@ -10,12 +10,11 @@ JSP_OBJ := $(patsubst $(JSP_ROOT)/lib/%.c,$(BUILD)/jsp/%.o,$(JSP_C)) \
 	$(patsubst $(JSP_ROOT)/lib/%.asm,$(BUILD)/jsp/%.o,$(JSP_ASM))
 CFLAGS := +zx -compiler=sdcc -vn -SO3 --opt-code-size --max-allocs-per-node200000 -Cs--reserve-regs-iy \
 	-Isrc -Iplatform -I$(JSP_ROOT)/include -I$(BUILD) -DJSP_SPRITE_REGISTRY_SIZE=29
-MASTERS := assets/source/loading-master.png assets/source/loading-colours.json \
-	assets/source/top-halftone.png assets/source/bottom-halftone.png \
-	assets/source/statics.json assets/source/upper-platform.json assets/source/pose-layout.json assets/source/hero-eyes.json \
+EDITABLE := $(shell find assets/editable -type f \( -name '*.png' -o -name '*.json' \))
+MASTERS := $(EDITABLE) assets/source/statics.json assets/source/upper-platform.json assets/source/pose-layout.json assets/source/hero-eyes.json \
 	../public/assets/spritesheet_others.png ../public/assets/spritesheet.png \
 	$(wildcard ../src/scenes/objects/*.js) ../src/scenes/constants.js
-TOOLS := tools/convert_graphics.py tools/spectrum.py tools/convert_statics.py tools/tiny_font.py \
+TOOLS := tools/convert_graphics.py tools/editable_graphics.py tools/spectrum.py tools/convert_statics.py tools/tiny_font.py \
 	tools/reset_view.py tools/collect_poses.mjs tools/export_player.py tools/export_enemies.py
 GENERATED := $(BUILD)/graphics.c $(BUILD)/game_graphics.c $(BUILD)/statics_graphics.c \
 	$(BUILD)/player_graphics.c $(BUILD)/world_graphics.c $(BUILD)/hero_nodes.c $(BUILD)/enemy_nodes.c $(BUILD)/enemy_graphics.c
@@ -33,10 +32,13 @@ PREVIEW_PLATFORM := platform/spectrum_preview.c $(COMMON)
 PREVIEW_GRAPHICS := $(BUILD)/graphics.c $(BUILD)/statics_graphics.c $(BUILD)/beeper_patterns.c
 SOUND_INPUTS := assets/source/beeper-patterns.json $(wildcard ../public/assets/sounds/*.ogg)
 
-.PHONY: all preview assets check test smoke sound-smoke game-smoke input-smoke route-smoke clean
+.PHONY: all preview assets graphics graphics-test check test smoke sound-smoke game-smoke input-smoke route-smoke clean
 all: $(BUILD)/hero-and-princess.tap
 preview: $(BUILD)/hero-and-princess-preview.tap
 assets: $(BUILD)/graphics.stamp $(BUILD)/sounds.stamp
+graphics: $(BUILD)/graphics.stamp
+graphics-test:
+	$(PYTHON) tests/editable_graphics_test.py
 
 $(BUILD)/graphics.stamp: $(TOOLS) $(MASTERS)
 	mkdir -p $(BUILD)

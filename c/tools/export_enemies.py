@@ -1,8 +1,8 @@
 """Export enemy artwork and weighted FSM tables from the JavaScript source."""
 import json
 import subprocess
-from PIL import Image
-from convert_statics import rasterize_pose, encode_mask2
+from convert_statics import encode_mask2
+from editable_graphics import read_sprite
 
 
 def export_enemies(root, build, c_array, compress):
@@ -47,13 +47,12 @@ def export_enemies(root, build, c_array, compress):
     (build / 'enemy_nodes.c').write_text('#include "enemies.h"\n' + '\n'.join(tables) +
         '\nconst BirdNode bird_nodes[BIRD_COUNT] = {\n' + ',\n'.join(bird_defs) + '\n};\n' +
         'const BallNode ball_nodes[BALL_COUNT] = {\n' + ',\n'.join(ball_defs) + '\n};\n')
-    sheet = Image.open(root / 'public/assets/spritesheet_others.png').convert('RGBA')
     cache, arrays, definitions, maxima = {}, [], [], {}
     for group, items in groups.items():
         entries = []
         maximum = 0
         for pose in items:
-            ink, mask, x, y = rasterize_pose(sheet, pose)
+            ink, mask, x, y = read_sprite(pose)
             raw = bytes(encode_mask2(ink, mask)); maximum = max(maximum, len(raw))
             if raw not in cache:
                 name = f'enemy_art_{len(cache)}'; cache[raw] = name

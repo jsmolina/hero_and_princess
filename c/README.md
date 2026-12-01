@@ -33,7 +33,7 @@ loading, followed by the control menu:
 3. **Sinclair:** Sinclair 1, keys 6/7 left/right, 8/9 down/up, 0 fire.
 
 The keyboard mapping matches the existing Misifu game. Release controls after
-selection before moving. The menu shows **v0.1** and the three control choices.
+selection before moving. The menu shows **v0.3** and the three control choices.
 **R** displays all 104 sprite positions for two seconds, then starts a fresh
 game with the selected controls. Before selecting controls, it returns to the
 menu instead. **M** returns to the menu. After the last life, **GAME OVER**
@@ -43,8 +43,11 @@ Three small hearts beside `GAME A` show remaining lives from the start.
 The rightmost heart disappears on each death; a fresh game restores all three.
 
 Action means jump or sword swing according to the current state. Held controls
-repeat every 100 ms, with priority right, left, up, down, action. Automatic
-transitions retain the source's 800 ms threshold checked on a 250 ms fast tick.
+repeat every 100 ms, with priority right, left, up, down, action.
+Entering a ball's occupied position immediately costs a life and starts the
+normal death flash and beeper effect. This applies to either direction,
+held-key repeats, and automatic landings. Jump over the ball or move away safely.
+Automatic transitions retain the source's 800 ms threshold checked on a 250 ms fast tick.
 Opening a lock takes ten fast ticks; death flashes for fourteen. The first
 three locks require the return journey for another key. The fourth rescue
 starts a new four-lock cycle, retaining lives, as in the JavaScript version.
@@ -74,7 +77,9 @@ starts a new four-lock cycle, retaining lives, as in the JavaScript version.
 | `tools/export_player.py` | Validate/export the FSM, share duplicate artwork, and compress player frames independently. |
 | `tools/export_enemies.py` | Export enemy FSMs, collision data, shared artwork, and pose tables. |
 | `tools/package_game.py` | Package the backdrop and executable in a TAP with a safe BASIC stack. |
-| `tools/convert_statics.py` | Scale/mask/crop artwork while preserving anchors and visible eyes. |
+| `tools/editable_graphics.py` | Read editable native PNGs, masks, and loading-screen colours. |
+| `tools/convert_graphics.py` | Convert PNG sources into Spectrum screens, packed sprites, and generated C. |
+| `tools/convert_statics.py` | Pack statics and retain the one-time Phaser rasterizer for importing artwork. |
 | `tools/reset_view.py` | Produce the all-segments diagnostic, group views, and position report. |
 
 Rules contain no drawing, clock reads, keyboard polling, or JSP types. Drawing
@@ -83,32 +88,49 @@ discrete state IDs; this port adds no continuous physics.
 
 ## Artwork and memory
 
+Edit the native PNGs in [`assets/editable/`](assets/editable/README.md) with
+Aseprite. That directory contains the bare background, loading screen, upper
+ledge, and 70 unique black/white/transparent sprite frames shared by 104 poses.
+Keep the canvas sizes and use solid black, solid white, or full transparency.
+`make graphics` regenerates previews and native graphics; `make` also builds
+the TAP. PNG edits are detected automatically and are never overwritten by the
+converter. The editable directory's README explains masks and shared frames.
+
 The playfield is 256×192, with two wall regions of 256×90 and 256×102. Background
 assets contain only brickwork and halftone shading; game objects are separate
 masked sprites. The upper ledge is a two-pixel solid line at y=89.
 
-The original 600×680 playfield maps to 256×192: `x = source_x * 256/600`
-and `y = source_y * 192/680`. Artwork uses the same transform on each axis,
-including source sprite scale and its center anchor. This preserves the
+The initial conversion mapped the original 600×680 playfield to 256×192:
+`x = source_x * 256/600` and `y = source_y * 192/680`, including source sprite
+scale and its center anchor. The editable PNGs retain that final scale and
+`assets/editable/sprites.json` retains their coordinates. This preserves the
 relationships between feet, platforms, hands, carried items, and locks.
 The earlier per-object offsets are removed. `assets/source/hero-eyes.json`
-records both original eye locations in every frame. The converter preserves
+records both original eye locations in every frame. The initial import preserved
 two separate black eye pixels with white paper around them at native resolution.
 White masks keep faces readable over the dots. The friend's platform swaps
 between resting and extended poses, restoring the resting pose on departure.
-Masks are closed again after scaling and feature edits: one- and two-pixel
-leaks are sealed and enclosed transparent regions become opaque white paper.
-The black artwork, eye pixels, positions, and sprite dimensions are preserved.
+The imported masks seal one- and two-pixel leaks and fill enclosed transparent
+regions with opaque white paper. Normal builds validate the hand-edited masks
+without changing their pixels. Paint interiors white and keep the silhouette
+closed when editing.
 `GAME A` uses native 3×5 lettering: 23×5 pixels for the text, 25×7 with padding,
 positioned at (3,3), clear of the life indicators.
 The snake is 25% taller, anchored at its original feet. The monkey is 10%
 narrower and 25% taller, with its arms transformed around the same foot anchors.
 Eye and mouth landmarks preserve its face at native resolution. The raised
 anger gesture retains its original height so it stays inside the top edge.
+Princess artwork uses nearly equal horizontal/vertical source scales, avoiding
+the flattened head and dress. Her held pose stays below the top edge and her
+free pose keeps its foot anchor. Carried swords use grip anchors while restoring
+their blade proportions; the pickup stays below the upper ledge. These changes
+are saved directly in the editable PNGs. World artwork shares transparent
+guard padding to leave room for the larger shapes in 48K RAM.
 
-The backgrounds and loading illustration use the saved imagegen masters and
-prompts in `assets/source/`. Native sprite artwork is converted directly from
-the original sheets. No image service is used by the build.
+The original backgrounds and loading illustration came from the saved imagegen
+masters and prompts in `assets/source/`. The Phaser sprite sheets supplied the
+initial sprite conversion. Builds now read the editable PNGs at native size;
+they do not rescale or re-dither them. No image service is used by the build.
 
 Native layout:
 
@@ -184,6 +206,7 @@ Useful artifacts:
 
 ```sh
 make test input-smoke game-smoke PYTHON=/usr/local/bin/python3
+make graphics-test PYTHON=/usr/local/bin/python3
 make route-smoke PYTHON=/usr/local/bin/python3
 make preview smoke sound-smoke PYTHON=/usr/local/bin/python3
 python3 tools/smoke_tape.py
@@ -193,7 +216,11 @@ python3 tools/check_sprite_masks.py
 - Host FSM tests cover movement, input priority/repeat, automatic transitions,
   cancellation, inventory, sword/guard hooks, lock cycles, lives, timed reset,
   automatic game-over return, and menu release gates.
-- Enemy tests cover collisions, ball branches and throw slots, punch windup,
+- Editable-artwork checks change one pixel in an isolated copy, run the real
+  converter, and verify the corresponding native bit changes while source PNGs
+  remain untouched. They also check mask colours, loading pixels, and Make dependencies.
+- Enemy tests cover immediate collision deaths for both ball slots, held-key
+  repeats, automatic landings, safe jumps and retreat, ball branches and throw slots, punch windup,
   knockback, nine-hit stages, the recovery window, and game lifecycle integration.
 - Native input tests inject actual keyboard/joystick port bytes: all menu choices,
   OPQA/Space, Kempston, Sinclair, simultaneous inputs, and held-key edges.
@@ -206,13 +233,14 @@ python3 tools/check_sprite_masks.py
   AI is frozen and fight health reduced in this rendering/interrupt fixture;
   full nine-hit combat is checked separately on the host and native Z80.
 - Native game rendering compares every byte of the initial scene, all 34 body
-  states with two distinct eyes, all 13 sword poses, all 35 enemy poses, two
+  states from the editable PNGs, all 13 sword poses, all 35 enemy poses, two
   simultaneous balls, remaining-life counts from three to zero, support
   swaps/restoration, both platform phases, the all-segments reset display,
   return from reset, game-over/menu screens, and a
-  complete nine-hit fight with the source-based reference. An independent inverse
-  projection checks sprite poses against the original Phaser coordinates,
-  centered frames, and 600×680 playfield, allowing for pixel resampling.
+  complete nine-hit fight with the PNG-based reference. Optional
+  `python3 tools/smoke_game.py --check-phaser-art` also checks the original eye
+  landmarks and an independent projection against the Phaser sheets. Use it
+  when checking the original conversion rather than intentionally redrawn art.
 - Graphics diagnostics verify all 104 ink bounds fit and compare complete video
   RAM after view changes, including sprite removal/background restoration.
 - Mask checks cover all 104 target poses, including the actual JSP mask/ink

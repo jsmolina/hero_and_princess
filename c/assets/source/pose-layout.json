@@ -6,21 +6,233 @@
   "group_offsets": {},
   "pose_offsets": {},
   "labels": {
-    "hero.faces.gameA": {"text": "GAME A", "x": 3, "y": 3}
+    "hero.faces.gameA": {
+      "text": "GAME A",
+      "x": 3,
+      "y": 3
+    }
   },
   "icons": {
-    "hero.faces.face1": {"name": "heart", "x": 34, "y": 3},
-    "hero.faces.face2": {"name": "heart", "x": 42, "y": 3},
-    "hero.faces.face3": {"name": "heart", "x": 50, "y": 3}
+    "hero.faces.face1": {
+      "name": "heart",
+      "x": 34,
+      "y": 3
+    },
+    "hero.faces.face2": {
+      "name": "heart",
+      "x": 42,
+      "y": 3
+    },
+    "hero.faces.face3": {
+      "name": "heart",
+      "x": 50,
+      "y": 3
+    }
   },
   "group_render_scales": {
-    "monkey": [0.9, 1.25],
-    "monkey_arms": [0.9, 1.25]
+    "monkey": [
+      0.9,
+      1.25
+    ],
+    "monkey_arms": [
+      0.9,
+      1.25
+    ],
+    "princess": [
+      0.85,
+      1.3
+    ],
+    "sword": [
+      0.9,
+      1.36
+    ]
   },
   "features": {
-    "enemies.monkey.left": {"eyes": [[149,196],[194,190]], "ink_lines": [[[129,243],[233,226]], [[133,274],[209,274]]]},
-    "enemies.monkey.middle": {"eyes": [[90,203],[127,198]], "ink_lines": [[[72,241],[176,239]], [[109,263],[194,263]]]},
-    "enemies.monkey.right": {"eyes": [[137,224],[176,220]], "ink_lines": [[[111,256],[204,247]], [[135,278],[190,278]]]},
-    "enemies.monkeyArm.rightAngry": {"render_scale": [0.9, 1]}
+    "enemies.monkey.left": {
+      "eyes": [
+        [
+          149,
+          196
+        ],
+        [
+          194,
+          190
+        ]
+      ],
+      "ink_lines": [
+        [
+          [
+            129,
+            243
+          ],
+          [
+            233,
+            226
+          ]
+        ],
+        [
+          [
+            133,
+            274
+          ],
+          [
+            209,
+            274
+          ]
+        ]
+      ]
+    },
+    "enemies.monkey.middle": {
+      "eyes": [
+        [
+          90,
+          203
+        ],
+        [
+          127,
+          198
+        ]
+      ],
+      "ink_lines": [
+        [
+          [
+            72,
+            241
+          ],
+          [
+            176,
+            239
+          ]
+        ],
+        [
+          [
+            109,
+            263
+          ],
+          [
+            194,
+            263
+          ]
+        ]
+      ]
+    },
+    "enemies.monkey.right": {
+      "eyes": [
+        [
+          137,
+          224
+        ],
+        [
+          176,
+          220
+        ]
+      ],
+      "ink_lines": [
+        [
+          [
+            111,
+            256
+          ],
+          [
+            204,
+            247
+          ]
+        ],
+        [
+          [
+            135,
+            278
+          ],
+          [
+            190,
+            278
+          ]
+        ]
+      ]
+    },
+    "enemies.monkeyArm.rightAngry": {
+      "render_scale": [
+        0.9,
+        1
+      ]
+    },
+    "princess.positions.pos1": {
+      "eyes": [
+        [
+          145,
+          134
+        ],
+        [
+          173,
+          137
+        ]
+      ]
+    },
+    "princess.positions.pos2": {
+      "eyes": [
+        [
+          147,
+          207
+        ],
+        [
+          171,
+          210
+        ]
+      ]
+    }
+  },
+  "frame_anchors": {
+    "sword": {
+      "23": [
+        111,
+        131
+      ],
+      "24": [
+        158,
+        55
+      ],
+      "25": [
+        35,
+        104
+      ],
+      "26": [
+        69,
+        110
+      ],
+      "27": [
+        39,
+        113
+      ],
+      "28": [
+        34,
+        94
+      ],
+      "29": [
+        69,
+        94
+      ],
+      "30": [
+        62,
+        117
+      ],
+      "31": [
+        33,
+        97
+      ],
+      "32": [
+        61,
+        123
+      ]
+    },
+    "princess": {
+      "18": [
+        157.5,
+        7
+      ],
+      "19": [
+        157.5,
+        396
+      ]
+    }
   }
 }

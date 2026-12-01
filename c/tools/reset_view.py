@@ -7,7 +7,8 @@ import subprocess
 import numpy as np
 from PIL import Image, ImageDraw
 
-from convert_statics import rasterize_pose, seal_sprite_mask
+from convert_statics import seal_sprite_mask
+from editable_graphics import paint_upper_platform, sprite_record, read_sprite
 
 
 def pose_group(identifier):
@@ -47,9 +48,14 @@ def build_reset_view(root, background):
             pose['pixel_icon'] = layout['icons'][pose['id']]
         if group in layout.get('group_render_scales', {}):
             pose['render_scale'] = layout['group_render_scales'][group]
-            name = pose['id'].split('.')[-1]
-            zone = next(zone for zone in monkey_anchors if name.startswith(zone))
-            pose['render_anchor'] = monkey_anchors[zone]
+            if group in ('monkey', 'monkey_arms'):
+                name = pose['id'].split('.')[-1]
+                zone = next(zone for zone in monkey_anchors if name.startswith(zone))
+                pose['render_anchor'] = monkey_anchors[zone]
+        anchor = layout.get('frame_anchors', {}).get(group, {}).get(str(pose['frame']))
+        if anchor:
+            pose['render_anchor'] = [pose['x'] + (anchor[0] - 315 / 2) * pose['scale'],
+                                     pose['y'] + (anchor[1] - 406 / 2) * pose['scale']]
         pose.update(layout.get('features', {}).get(pose['id'], {}))
         if group == 'hero':
             pose['eyes'] = eyes[str(pose['frame'])]
@@ -64,8 +70,10 @@ def build_reset_view(root, background):
         extra = layout["pose_offsets"].get(pose["id"], [0, 0])
         pose["screen_offset"] = [offset[0] + extra[0], offset[1] + extra[1]]
         assert not pose.get("rotate", 0), "Rotation needs an explicit anchor conversion"
-        black, opaque, x, y = rasterize_pose(sheets[pose["sheet"]], pose)
-        assert np.array_equal(seal_sprite_mask(opaque), opaque), f"Unsealed target mask: {pose['id']}"
+        pose['native_art'] = sprite_record(pose)
+        black, opaque, x, y = read_sprite(pose)
+        if not np.array_equal(seal_sprite_mask(opaque), opaque):
+            raise ValueError(f"assets/editable/{pose['native_art']['file']}: close silhouette gaps and paint enclosed areas opaque white")
         ys, xs = np.where(black)
         bounds = [int(x + xs.min()), int(y + ys.min()), int(x + xs.max() + 1), int(y + ys.max() + 1)]
         if not (0 <= bounds[0] < bounds[2] <= 256 and 0 <= bounds[1] < bounds[3] <= 192):
@@ -84,11 +92,11 @@ def build_reset_view(root, background):
               "clipped": clipped, "coincident_poses": [ids for ids in coincident.values() if len(ids) > 1], "poses": records}
     (assets / "pose-layout-report.json").write_text(json.dumps(report, indent=2) + "\n")
     if clipped:
-        raise ValueError(f"Pose layout clips visible ink: {clipped}; set explicit offsets in pose-layout.json")
+        raise ValueError(f"Pose layout clips visible ink: {clipped}; adjust coordinates in assets/editable/sprites.json")
 
-    background_ink = np.asarray(background.convert("L")) < 128
-    upper = json.loads((assets / "source/upper-platform.json").read_text())
-    background_ink[upper["y"]:upper["y"] + upper["height"]] = True
+    backdrop = background.convert('L')
+    paint_upper_platform(backdrop)
+    background_ink = np.asarray(backdrop) < 128
     all_ink, all_mask = np.zeros((192, 256), bool), np.zeros((192, 256), bool)
     atlas = Image.new("RGB", (768, ((len(groups) + 2) // 3) * 222), "white")
     draw = ImageDraw.Draw(atlas)

@@ -9,7 +9,8 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-from spectrum import decode_screen, encode_colour, encode_mono, tile_bytes
+from spectrum import decode_screen, encode_mono, tile_bytes
+from editable_graphics import read_background, read_loading
 from convert_statics import export_statics
 from reset_view import build_reset_view
 from export_player import export_player
@@ -18,26 +19,6 @@ from export_enemies import export_enemies
 ROOT = Path(__file__).resolve().parents[2]
 PORT = ROOT / "c"
 ASSETS = PORT / "assets"
-BACKGROUND_INK_GAIN = 1.5
-
-
-def make_walls():
-    # Re-rasterize the master dots at the real screen resolution. Thresholding
-    # area-averaged dots would turn their grey averages into solid black patches.
-    bayer = (np.array([[0, 8, 2, 10], [12, 4, 14, 6],
-                       [3, 11, 1, 9], [15, 7, 13, 5]]) + .5) / 16
-    walls = Image.new("L", (256, 192), 255)
-    # Keep the two original LCD regions in their 320:360 height relationship.
-    for filename, height, origin_y in (("top-halftone.png", 90, 0),
-                                        ("bottom-halftone.png", 102, 90)):
-        master = Image.open(ASSETS / "source" / filename).convert("L")
-        grey = np.asarray(master.resize((256, height), Image.Resampling.BOX), dtype=float)
-        # Boost dot coverage at native resolution; pure white stays white.
-        density = np.clip((1 - grey / 255) * BACKGROUND_INK_GAIN, 0, 1)
-        threshold = np.tile(bayer, ((height + 3) // 4, 64))[:height]
-        panel = Image.fromarray(np.where(density > threshold, 0, 255).astype(np.uint8))
-        walls.paste(panel, (0, origin_y))
-    return walls.convert("1")
 
 
 def c_array(name, values):
@@ -92,12 +73,8 @@ def main():
     args = parser.parse_args()
     for directory in ("screens", "preview"):
         (ASSETS / directory).mkdir(parents=True, exist_ok=True)
-    loading_master = Image.open(ASSETS / "source/loading-master.png").convert("RGB")
-    # Art-directed attributes keep skin highlights uniformly white and give the
-    # blade white metal rather than the source illustration's yellow shading.
-    loading_colours = json.loads((ASSETS / "source/loading-colours.json").read_text())
-    loading = encode_colour(loading_master.resize((256, 192), Image.Resampling.BOX), **loading_colours)
-    walls = make_walls()
+    loading = read_loading()
+    walls = read_background()
     screens = {"loading": loading, "background": encode_mono(walls)}
     previews = {name: save_screen(name, data) for name, data in screens.items()}
     previews["background"].crop((0, 0, 256, 90)).save(ASSETS / "preview/top-background.png")
@@ -114,7 +91,7 @@ def main():
         "viewport": [256, 192], "screen_bytes": 6912,
         "background_attribute": "0x78: bright white paper, black ink",
         "unique_tiles": tile_count, "background_cell_bytes": 768 * 8,
-        "background_ink_gain": BACKGROUND_INK_GAIN,
+        "background_source": "assets/editable/background.png",
         "background_black_fraction": round(float((np.asarray(walls.convert("L")) < 128).mean()), 4),
     }
     (ASSETS / "graphics-report.json").write_text(json.dumps(report, indent=2) + "\n")

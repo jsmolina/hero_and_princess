@@ -40,7 +40,7 @@ def encode_mono(image):
     return pack_bitmap(pixels) + bytes([MONO_ATTRIBUTE]) * 768
 
 
-def encode_colour(image, *, bright=None, white_cells=()):
+def encode_colour(image, *, bright=None, white_cells=(), preferred_attributes=None):
     """Minimize RGB error using a legal INK/PAPER pair and shared BRIGHT per cell."""
     if image.size != (WIDTH, HEIGHT):
         raise ValueError("Expected a 256x192 source")
@@ -50,12 +50,28 @@ def encode_colour(image, *, bright=None, white_cells=()):
     pairs = list(combinations(range(8), 2))
     brightness_levels = (0, 1) if bright is None else (bright,)
     white_cells = set(map(tuple, white_cells))
+    if preferred_attributes is not None:
+        if len(preferred_attributes) != 768 or any(not 0 <= a < 128 for a in preferred_attributes):
+            raise ValueError('Expected 768 Spectrum attributes without FLASH')
     for cell_y in range(24):
         for cell_x in range(32):
             y, x = cell_y * 8, cell_x * 8
             cell = source[y:y + 8, x:x + 8]
             best_error = float("inf")
             cell_pairs = [(0, 7)] if (cell_x, cell_y) in white_cells else pairs
+            if preferred_attributes is not None:
+                attribute = preferred_attributes[cell_y * 32 + cell_x]
+                brightness, paper, ink = (attribute >> 6) & 1, (attribute >> 3) & 7, attribute & 7
+                if brightness in brightness_levels and ((cell_x, cell_y) not in white_cells or (paper, ink) == (0, 7)):
+                    colours = palette(brightness)
+                    errors = ((cell[:, :, None, :] - colours) ** 2).sum(axis=3)
+                    best_pixels = errors[:, :, ink] < errors[:, :, paper]
+                    best_error = np.minimum(errors[:, :, ink], errors[:, :, paper]).sum()
+                    best_attribute = attribute
+                if best_error == 0:
+                    ink_pixels[y:y + 8, x:x + 8] = best_pixels
+                    attributes.append(best_attribute)
+                    continue
             for brightness in brightness_levels:
                 colours = palette(brightness)
                 errors = ((cell[:, :, None, :] - colours) ** 2).sum(axis=3)

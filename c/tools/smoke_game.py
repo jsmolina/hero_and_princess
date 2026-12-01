@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Execute native menu/game draws, comparing every player pose to source geometry."""
+"""Compare native menu/game draws with editable artwork and optional Phaser geometry."""
 
+import argparse
 import json
 from functools import lru_cache
 from pathlib import Path
@@ -12,33 +13,33 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 from check_graphics import read_symbols, check_memory
-from convert_statics import rasterize_pose
 from spectrum import encode_mono, decode_screen
+from editable_graphics import paint_upper_platform, read_sprite, sprite_record
 
 PORT = Path(__file__).resolve().parents[1]
 BUILD = PORT / "build"
 
 
 @lru_cache(maxsize=8)
-def scene_base(picked, support=False, phase=0, lives=3):
+def scene_base(picked, support=False, phase=0, lives=3, locks=4):
     assets = PORT / "assets"
     scene = Image.open(assets / "preview/background.png").convert("RGBA")
-    ledge = json.loads((assets / "source/upper-platform.json").read_text())
-    ImageDraw.Draw(scene).rectangle((0, ledge["y"], 255, ledge["y"] + ledge["height"] - 1), fill="black")
+    paint_upper_platform(scene)
     poses = json.loads((assets / "pose-layout-report.json").read_text())["poses"]
     statics = json.loads((assets / "source/statics.json").read_text())
-    selected = [dict(p, sheet="others") for p in statics if p.get("initially_visible", True) and not (picked and p["name"] in ("key", "sword"))]
+    selected = [dict(p, sheet="others") for p in statics if p.get("initially_visible", True) and p['name'] not in picked]
     if phase:
         selected = [p for p in selected if p["name"] != "platform_phase_1"]
         selected += [dict(p, sheet="others") for p in statics if p["name"] == "platform_phase_2"]
     if support:
         selected = [p for p in selected if p['name'] != 'friend_platform_rest']
         selected += [dict(p, sheet="others") for p in statics if p["name"] == "friend_platform_extended"]
-    selected += [p for p in poses if p["id"] == "hero.faces.gameA" or p["id"] == "princess.positions.pos1" or p["group"] == "locks"]
+    princess = 'princess.positions.pos1' if locks else 'princess.positions.pos2'
+    remaining = tuple('princess.locks.' + name for name in ('lock4', 'lock2', 'lock3', 'lock1')[:locks])
+    selected += [p for p in poses if p['id'] in ('hero.faces.gameA', princess) + remaining]
     selected += [p for p in poses if p['id'] in tuple(f'hero.faces.face{i}' for i in range(1,lives+1))]
-    sheets = {name: Image.open(PORT.parent / "public/assets" / filename).convert("RGBA") for name, filename in (("hero", "spritesheet.png"), ("others", "spritesheet_others.png"))}
     for pose in selected:
-        black, opaque, x, y = rasterize_pose(sheets[pose["sheet"]], pose)
+        black, opaque, x, y = read_sprite(pose)
         pixels = np.zeros((*black.shape, 4), np.uint8)
         pixels[:, :, :3] = np.where(black[:, :, None], 0, 255)
         pixels[:, :, 3] = opaque.astype(np.uint8) * 255
@@ -50,8 +51,7 @@ def scene_base(picked, support=False, phase=0, lives=3):
 def pose_art(identifier):
     poses = json.loads((PORT / "assets/pose-layout-report.json").read_text())["poses"]
     pose = next(p for p in poses if p["id"] == identifier)
-    filename = "spritesheet.png" if pose["sheet"] == "hero" else "spritesheet_others.png"
-    black, opaque, x, y = rasterize_pose(Image.open(PORT.parent / "public/assets" / filename).convert("RGBA"), pose)
+    black, opaque, x, y = read_sprite(pose)
     pixels = np.zeros((*black.shape, 4), np.uint8)
     pixels[:, :, :3] = np.where(black[:, :, None], 0, 255)
     pixels[:, :, 3] = opaque.astype(np.uint8) * 255
@@ -61,11 +61,11 @@ def pose_art(identifier):
 INITIAL_ENEMIES = ('enemies.bird.pos1', 'enemies.monkey.left', 'enemies.monkeyArm.leftDrop')
 
 
-def source_scene(state=None, item=None, picked=False, phase=0, enemies=INITIAL_ENEMIES, lives=3):
+def source_scene(state=None, item=None, picked=(), phase=0, enemies=INITIAL_ENEMIES, lives=3, locks=4):
     poses = json.loads((PORT / "assets/pose-layout-report.json").read_text())["poses"]
     body = [p for p in poses if p["group"] == "hero"]
     support = state is not None and body[state]["id"].split(".")[-1] in ("pos14", "pos14_1")
-    scene = scene_base(picked, support, phase, lives).copy()
+    scene = scene_base(picked, support, phase, lives, locks).copy()
     selected = [p for p in poses if p['id'] in enemies]
     if state is not None: selected.append([p for p in poses if p["group"] == "hero"][state])
     if item is not None and item != 255: selected.append([p for p in poses if p["group"] == "sword"][item])
@@ -88,6 +88,16 @@ def check_eyes(screen, pose):
         assert pixels[y,x] == 0 and pixels[y,x-1] == 255 and pixels[y,x+1] == 255, (pose['id'], 'eye', x,y)
 
 
+def check_pose_pixels(screen, pose):
+    ink, opaque, x, y = read_sprite(pose)
+    height, width = ink.shape
+    left, top, right, bottom = max(0, x), max(0, y), min(256, x + width), min(192, y + height)
+    mask = opaque[top-y:bottom-y, left-x:right-x]
+    expected = ink[top-y:bottom-y, left-x:right-x]
+    actual = np.asarray(decode_screen(screen).convert('L'))[top:bottom, left:right] == 0
+    assert np.array_equal(actual[mask], expected[mask]), (pose['id'], 'editable sprite pixels differ')
+
+
 def text_scene(lines, screen=None):
     rom = Path(shutil.which('zcc')).resolve().parents[1] / 'src/z80asm/t/data/zx48.rom'
     font = rom.read_bytes()
@@ -102,7 +112,7 @@ def text_scene(lines, screen=None):
 
 
 def menu_scene():
-    return text_scene([(4,7,'HERO AND PRINCESS'),(6,14,'v0.1'),(8,8,'1. Keyboard'),
+    return text_scene([(4,7,'HERO AND PRINCESS'),(6,14,'v0.3'),(8,8,'1. Keyboard'),
                        (10,8,'2. Kempston'),(12,8,'3. Sinclair'),(22,5,'R RESET        M MENU')])
 
 
@@ -154,7 +164,16 @@ def check_source_geometry():
 
 
 def main():
-    check_source_geometry()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check-phaser-art', action='store_true',
+                        help='Also compare artwork/eye landmarks with the original Phaser sheets')
+    args = parser.parse_args()
+    if args.check_phaser_art:
+        check_source_geometry()
+    poses = json.loads((PORT / 'assets/pose-layout-report.json').read_text())['poses']
+    for pose in poses:
+        assert pose['native_art'] == sprite_record(pose), (pose['id'], 'stale layout; run make graphics')
+    print(f'Editable sources: {len(poses)} pose records match their PNG sources')
     symbols = read_symbols(BUILD / "game-smoke.map")
     check_memory(BUILD / "game-smoke.map")
     rom = Path(shutil.which("zcc")).resolve().parents[1] / "src/z80asm/t/data/zx48.rom"
@@ -169,16 +188,16 @@ def main():
     layout = json.loads((PORT / 'assets/pose-layout-report.json').read_text())['poses']
     enemy_poses = [p for group in ('bird','monkey','monkey_arms','balls') for p in layout if p['group'] == group]
     for i, state in enumerate(fsm):
-        cases.append((i + 2, "hero_" + state["name"], source_scene(i, body_to_item.get(state["name"]), True)))
+        cases.append((i + 2, "hero_" + state["name"], source_scene(i, body_to_item.get(state["name"]), ('key', 'sword'))))
     for i in range(len(swords)):
         body = swords[i]["id"].split(".")[-1].split("_")[0]
-        cases.append((100 + i, f"item_{i}", source_scene(state_ids[body], i, True)))
+        cases.append((100 + i, f"item_{i}", source_scene(state_ids[body], i, ('key', 'sword'))))
     for i, pose in enumerate(enemy_poses):
         cases.append((201+i, 'enemy_' + pose['id'].split('.')[-1], source_scene(0, enemies=(pose['id'],))))
     cases += [
         (236, 'two_balls', source_scene(0, enemies=INITIAL_ENEMIES + ('enemies.ball.hBtopScreenFallsLeftFloor','enemies.ball.hBtopScreenFallsMiddle2'))),
         (237, 'support_restored', source_scene(state_ids['pos15'])),
-        (240, 'nine_hits', source_scene(state_ids['pos25'], body_to_item['pos25'], True,
+        (240, 'nine_hits', source_scene(state_ids['pos25'], body_to_item['pos25'], ('key', 'sword'),
               enemies=('enemies.bird.pos1','enemies.monkey.middle','enemies.monkeyArm.middleDrop')))
     ]
     for lives in range(3):
@@ -187,7 +206,22 @@ def main():
         (244,'lcd_reset',(PORT / 'assets/screens/all-segments.scr').read_bytes()),
         (245,'after_reset',source_scene(0)),
         (246,'game_over',text_scene([(10,11,'GAME OVER')],source_scene(0,lives=0))),
-        (247,'after_game_over',menu_scene())
+        (247,'after_game_over',menu_scene()),
+        (248,'princess_free',source_scene(0,locks=0)),
+        (249,'ball_kills_on_entry',source_scene(state_ids['pos19'],body_to_item['pos19'],('key','sword'), lives=2,
+             enemies=INITIAL_ENEMIES + ('enemies.ball.hTtopScreenRight1',))),
+        (250,'ball_allows_jump',source_scene(state_ids['pos18'],body_to_item['pos18'],('key','sword'),
+             enemies=INITIAL_ENEMIES + ('enemies.ball.hTtopScreenRight1',))),
+        (251,'ball_allows_retreat',source_scene(state_ids['pos16_1'],picked=('key',),
+             enemies=INITIAL_ENEMIES + ('enemies.ball.hTtopScreenRight1',))),
+        (252,'ball_kills_repeated_left',source_scene(picked=('key','sword'),lives=2,
+             enemies=INITIAL_ENEMIES + ('enemies.ball.hTtopScreenRight0',))),
+        (253,'ball_passes_under_jump',source_scene(state_ids['pos19'],body_to_item['pos19'],('key','sword'),
+             enemies=INITIAL_ENEMIES + ('enemies.ball.hTtopScreenRight2',))),
+        (254,'ball_kills_on_landing',source_scene(state_ids['pos17'],body_to_item['pos17'],('key','sword'),lives=2,
+             enemies=INITIAL_ENEMIES + ('enemies.ball.hTtopScreenRight2',))),
+        (255,'ball_kills_moving_right',source_scene(state_ids['pos19'],body_to_item['pos19'],('key','sword'),lives=2,
+             enemies=INITIAL_ENEMIES + ('enemies.ball.hTtopScreenRight1',)))
     ]
     captures = BUILD / "game-captures"
     captures.mkdir(exist_ok=True)
@@ -208,12 +242,12 @@ def main():
             (captures / f"{name}-expected.scr").write_bytes(expected)
             decode_screen(expected).resize((768, 576), Image.Resampling.NEAREST).save(captures / f"{name}-expected.png")
             raise AssertionError(f"{name}: {differences} video bytes differ")
-        if 2 <= request < 2 + len(fsm):
+        if args.check_phaser_art and 2 <= request < 2 + len(fsm):
             check_eyes(actual, [p for p in layout if p['group'] == 'hero'][request - 2])
         if name in ("menu", "playing"):
             (PORT / "assets/screens" / f"{name}.scr").write_bytes(actual)
             decode_screen(actual).resize((768, 576), Image.Resampling.NEAREST).save(PORT / "assets/preview" / f"{name}-3x.png")
-    print(f"Z80 rendering: menu v0.1, timed reset with 104 poses, game-over return, remaining lives 0-3, platform swaps, {len(fsm)} two-eye hero poses, {len(swords)} items, {len(enemy_poses)} enemy poses, two balls and nine-hit combat passed")
+    print(f"Z80 rendering: menu v0.3, immediate ball deaths/jump/retreat, timed reset with 104 poses, game-over return, remaining lives 0-3, platform swaps, {len(fsm)} hero poses, {len(swords)} items, {len(enemy_poses)} enemy poses, two balls and nine-hit combat passed")
     review = Image.new("RGB", (768, 416), "white")
     labels = ImageDraw.Draw(review)
     for i, name in enumerate(("pos6", "pos9", "pos14", "pos16", "pos17", "pos27")):

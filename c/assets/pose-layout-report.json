@@ -85,6 +85,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/status/face1.png",
+        "x": 34,
+        "y": 3,
+        "size": [
+          8,
+          8
+        ]
+      },
       "group": "status",
       "ink_bounds": [
         35,
@@ -113,6 +122,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/status/face1.png",
+        "x": 42,
+        "y": 3,
+        "size": [
+          8,
+          8
+        ]
+      },
       "group": "status",
       "ink_bounds": [
         43,
@@ -141,6 +159,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/status/face1.png",
+        "x": 50,
+        "y": 3,
+        "size": [
+          8,
+          8
+        ]
+      },
       "group": "status",
       "ink_bounds": [
         51,
@@ -169,6 +196,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/status/gameA.png",
+        "x": 3,
+        "y": 3,
+        "size": [
+          32,
+          8
+        ]
+      },
       "group": "status",
       "ink_bounds": [
         3,
@@ -190,15 +226,32 @@
         "left": "pos19",
         "jump": "pos18"
       },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        471.375,
+        280.0
+      ],
       "screen_offset": [
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/sword/pos17.png",
+        "x": 193,
+        "y": 69,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "sword",
       "ink_bounds": [
-        193,
-        73,
-        203,
+        194,
+        70,
+        204,
         80
       ]
     },
@@ -215,16 +268,33 @@
         "noAction": "pos17",
         "left": "pos19"
       },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        453.375,
+        192.0
+      ],
       "screen_offset": [
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/sword/pos17.png",
+        "x": 185,
+        "y": 45,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "sword",
       "ink_bounds": [
-        185,
-        48,
-        195,
-        55
+        186,
+        46,
+        196,
+        56
       ]
     },
     {
@@ -240,16 +310,33 @@
         "left": "pos21",
         "jump": "pos20"
       },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        380.375,
+        278.0
+      ],
       "screen_offset": [
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/sword/pos17.png",
+        "x": 154,
+        "y": 69,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "sword",
       "ink_bounds": [
-        154,
-        72,
-        164,
-        79
+        155,
+        70,
+        165,
+        80
       ]
     },
     {
@@ -265,16 +352,33 @@
         "noAction": "pos19",
         "left": "pos20"
       },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        355.125,
+        195.0
+      ],
       "screen_offset": [
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/sword/pos20.png",
+        "x": 138,
+        "y": 52,
+        "size": [
+          16,
+          8
+        ]
+      },
       "group": "sword",
       "ink_bounds": [
-        138,
+        139,
         53,
         152,
-        58
+        59
       ]
     },
     {
@@ -289,15 +393,32 @@
       "actions": {
         "left": "pos22"
       },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        354.375,
+        259.25
+      ],
       "screen_offset": [
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/sword/pos21.png",
+        "x": 148,
+        "y": 65,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "sword",
       "ink_bounds": [
         149,
-        68,
-        159,
+        66,
+        158,
         75
       ]
     },
@@ -313,16 +434,33 @@
       "actions": {
         "left": "pos23"
       },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        217.125,
+        258.75
+      ],
       "screen_offset": [
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/sword/pos22.png",
+        "x": 89,
+        "y": 65,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "sword",
       "ink_bounds": [
-        91,
-        68,
-        102,
-        74
+        90,
+        66,
+        101,
+        75
       ]
     },
     {
@@ -337,16 +475,33 @@
       "actions": {
         "up": "pos24"
       },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        55.875,
+        241.75
+      ],
       "screen_offset": [
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/sword/pos23.png",
+        "x": 18,
+        "y": 59,
+        "size": [
+          8,
+          16
+        ]
+      },
       "group": "sword",
       "ink_bounds": [
-        19,
-        62,
+        20,
+        60,
         25,
-        69
+        70
       ]
     },
     {
@@ -363,14 +518,31 @@
         "down": "pos23",
         "jump": "pos24_2"
       },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        50.375,
+        107.5
+      ],
       "screen_offset": [
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/sword/pos24.png",
+        "x": 19,
+        "y": 19,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "sword",
       "ink_bounds": [
-        19,
-        23,
+        20,
+        20,
         28,
         32
       ]
@@ -389,15 +561,32 @@
         "down": "pos23",
         "jump": "pos24"
       },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        64.125,
+        142.75
+      ],
       "screen_offset": [
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/sword/pos22.png",
+        "x": 24,
+        "y": 32,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "sword",
       "ink_bounds": [
-        26,
+        25,
+        33,
         36,
-        37,
         42
       ]
     },
@@ -415,16 +604,33 @@
         "left": "pos24",
         "jump": "pos25_2"
       },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        196.125,
+        93.5
+      ],
       "screen_offset": [
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/sword/pos25.png",
+        "x": 80,
+        "y": 17,
+        "size": [
+          8,
+          16
+        ]
+      },
       "group": "sword",
       "ink_bounds": [
-        80,
-        20,
+        81,
+        18,
         87,
-        28
+        29
       ]
     },
     {
@@ -441,16 +647,33 @@
         "left": "pos24",
         "jump": "pos25"
       },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        220.875,
+        131.75
+      ],
       "screen_offset": [
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/sword/pos25_2.png",
+        "x": 88,
+        "y": 29,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "sword",
       "ink_bounds": [
-        88,
-        31,
-        100,
-        39
+        89,
+        30,
+        99,
+        40
       ]
     },
     {
@@ -467,16 +690,33 @@
         "left": "pos25",
         "jump": "pos26_2"
       },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        355.875,
+        58.0
+      ],
       "screen_offset": [
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/sword/pos26.png",
+        "x": 149,
+        "y": 7,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "sword",
       "ink_bounds": [
-        149,
-        10,
+        150,
+        8,
         157,
-        18
+        19
       ]
     },
     {
@@ -493,16 +733,33 @@
         "left": "pos25",
         "jump": "pos26"
       },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        368.875,
+        93.5
+      ],
       "screen_offset": [
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/sword/pos26_2.png",
+        "x": 154,
+        "y": 18,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "sword",
       "ink_bounds": [
-        156,
-        21,
-        167,
-        28
+        155,
+        19,
+        166,
+        29
       ]
     },
     {
@@ -532,6 +789,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos1.png",
+        "x": 8,
+        "y": 163,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         9,
@@ -569,6 +835,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos2.png",
+        "x": 34,
+        "y": 168,
+        "size": [
+          32,
+          24
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         35,
@@ -605,6 +880,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos3.png",
+        "x": 16,
+        "y": 126,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         17,
@@ -641,6 +925,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos4.png",
+        "x": 38,
+        "y": 129,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         39,
@@ -677,6 +970,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos5.png",
+        "x": 30,
+        "y": 100,
+        "size": [
+          40,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         30,
@@ -713,6 +1015,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos5.png",
+        "x": 30,
+        "y": 100,
+        "size": [
+          40,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         30,
@@ -749,6 +1060,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos6.png",
+        "x": 72,
+        "y": 113,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         73,
@@ -784,6 +1104,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos7.png",
+        "x": 99,
+        "y": 154,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         100,
@@ -820,6 +1149,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos8.png",
+        "x": 95,
+        "y": 91,
+        "size": [
+          32,
+          24
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         96,
@@ -855,6 +1193,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos8.png",
+        "x": 95,
+        "y": 91,
+        "size": [
+          32,
+          24
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         96,
@@ -892,6 +1239,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos9.png",
+        "x": 112,
+        "y": 114,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         113,
@@ -929,6 +1285,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos10.png",
+        "x": 136,
+        "y": 112,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         137,
@@ -964,6 +1329,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos11.png",
+        "x": 150,
+        "y": 150,
+        "size": [
+          40,
+          24
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         151,
@@ -999,6 +1373,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos12.png",
+        "x": 166,
+        "y": 99,
+        "size": [
+          32,
+          24
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         167,
@@ -1034,6 +1417,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos12.png",
+        "x": 166,
+        "y": 99,
+        "size": [
+          32,
+          24
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         167,
@@ -1069,6 +1461,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos13.png",
+        "x": 167,
+        "y": 118,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         168,
@@ -1104,6 +1505,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos13.png",
+        "x": 167,
+        "y": 118,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         168,
@@ -1139,6 +1549,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos14.png",
+        "x": 183,
+        "y": 132,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         184,
@@ -1174,6 +1593,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos14.png",
+        "x": 183,
+        "y": 132,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         184,
@@ -1209,6 +1637,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos15.png",
+        "x": 191,
+        "y": 116,
+        "size": [
+          40,
+          24
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         192,
@@ -1244,6 +1681,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos15.png",
+        "x": 191,
+        "y": 116,
+        "size": [
+          40,
+          24
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         192,
@@ -1280,6 +1726,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos16.png",
+        "x": 200,
+        "y": 91,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         201,
@@ -1315,6 +1770,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos16.png",
+        "x": 200,
+        "y": 91,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         201,
@@ -1352,6 +1816,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos17.png",
+        "x": 201,
+        "y": 63,
+        "size": [
+          40,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         202,
@@ -1388,6 +1861,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos18.png",
+        "x": 192,
+        "y": 44,
+        "size": [
+          40,
+          24
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         193,
@@ -1425,6 +1907,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos19.png",
+        "x": 161,
+        "y": 63,
+        "size": [
+          40,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         162,
@@ -1461,6 +1952,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos20.png",
+        "x": 149,
+        "y": 36,
+        "size": [
+          40,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         150,
@@ -1497,6 +1997,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos21.png",
+        "x": 119,
+        "y": 63,
+        "size": [
+          40,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         120,
@@ -1533,6 +2042,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos22.png",
+        "x": 59,
+        "y": 60,
+        "size": [
+          40,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         60,
@@ -1569,6 +2087,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos23.png",
+        "x": 20,
+        "y": 62,
+        "size": [
+          40,
+          24
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         21,
@@ -1606,6 +2133,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos24.png",
+        "x": 0,
+        "y": 25,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         1,
@@ -1643,6 +2179,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos25.png",
+        "x": 67,
+        "y": 24,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         68,
@@ -1680,6 +2225,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos26.png",
+        "x": 132,
+        "y": 16,
+        "size": [
+          40,
+          24
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         133,
@@ -1716,6 +2270,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/hero/pos27.png",
+        "x": 192,
+        "y": 12,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "hero",
       "ink_bounds": [
         193,
@@ -1740,6 +2303,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/bird/pos1.png",
+        "x": 166,
+        "y": 88,
+        "size": [
+          32,
+          16
+        ]
+      },
       "group": "bird",
       "ink_bounds": [
         167,
@@ -1767,12 +2339,21 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/bird/pos2.png",
+        "x": 132,
+        "y": 93,
+        "size": [
+          40,
+          24
+        ]
+      },
       "group": "bird",
       "ink_bounds": [
         133,
-        94,
-        164,
-        113
+        103,
+        163,
+        114
       ]
     },
     {
@@ -1794,6 +2375,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/bird/pos3.png",
+        "x": 115,
+        "y": 98,
+        "size": [
+          32,
+          24
+        ]
+      },
       "group": "bird",
       "ink_bounds": [
         116,
@@ -1821,6 +2411,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/bird/pos4.png",
+        "x": 73,
+        "y": 94,
+        "size": [
+          24,
+          24
+        ]
+      },
       "group": "bird",
       "ink_bounds": [
         74,
@@ -1845,6 +2444,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/bird/pos5.png",
+        "x": 26,
+        "y": 92,
+        "size": [
+          32,
+          16
+        ]
+      },
       "group": "bird",
       "ink_bounds": [
         27,
@@ -1908,6 +2516,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/monkey/left.png",
+        "x": 32,
+        "y": 25,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "monkey",
       "ink_bounds": [
         33,
@@ -1971,11 +2588,20 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/monkey/middle.png",
+        "x": 97,
+        "y": 19,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "monkey",
       "ink_bounds": [
         98,
         20,
-        128,
+        129,
         43
       ]
     },
@@ -2034,6 +2660,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/monkey/right.png",
+        "x": 164,
+        "y": 7,
+        "size": [
+          32,
+          24
+        ]
+      },
       "group": "monkey",
       "ink_bounds": [
         165,
@@ -2064,12 +2699,21 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/monkey_arms/leftTake.png",
+        "x": 51,
+        "y": 17,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "monkey_arms",
       "ink_bounds": [
-        52,
+        51,
         18,
         59,
-        27
+        28
       ]
     },
     {
@@ -2094,6 +2738,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/monkey_arms/leftDrop.png",
+        "x": 60,
+        "y": 31,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "monkey_arms",
       "ink_bounds": [
         61,
@@ -2124,6 +2777,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/monkey_arms/leftPunch.png",
+        "x": 31,
+        "y": 23,
+        "size": [
+          24,
+          16
+        ]
+      },
       "group": "monkey_arms",
       "ink_bounds": [
         32,
@@ -2154,6 +2816,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/monkey_arms/leftPunch.png",
+        "x": 93,
+        "y": 17,
+        "size": [
+          24,
+          16
+        ]
+      },
       "group": "monkey_arms",
       "ink_bounds": [
         94,
@@ -2184,6 +2855,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/monkey_arms/leftDrop.png",
+        "x": 120,
+        "y": 23,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "monkey_arms",
       "ink_bounds": [
         121,
@@ -2214,12 +2894,21 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/monkey_arms/leftTake.png",
+        "x": 112,
+        "y": 10,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "monkey_arms",
       "ink_bounds": [
-        113,
+        112,
         11,
         120,
-        20
+        21
       ]
     },
     {
@@ -2246,6 +2935,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/monkey_arms/rightPunch.png",
+        "x": 166,
+        "y": 6,
+        "size": [
+          16,
+          8
+        ]
+      },
       "group": "monkey_arms",
       "ink_bounds": [
         167,
@@ -2278,6 +2976,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/monkey_arms/rightAngry.png",
+        "x": 180,
+        "y": 4,
+        "size": [
+          16,
+          8
+        ]
+      },
       "group": "monkey_arms",
       "ink_bounds": [
         181,
@@ -2310,10 +3017,19 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/monkey_arms/rightTake.png",
+        "x": 180,
+        "y": 0,
+        "size": [
+          16,
+          8
+        ]
+      },
       "group": "monkey_arms",
       "ink_bounds": [
         181,
-        2,
+        0,
         188,
         6
       ]
@@ -2336,6 +3052,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+        "x": 105,
+        "y": 49,
+        "size": [
+          24,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         106,
@@ -2362,6 +3087,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 106,
+        "y": 65,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         107,
@@ -2388,6 +3122,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 65,
+        "y": 93,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         66,
@@ -2417,6 +3160,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 57,
+        "y": 121,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         58,
@@ -2446,6 +3198,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 35,
+        "y": 158,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         36,
@@ -2472,6 +3233,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+        "x": 56,
+        "y": 55,
+        "size": [
+          24,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         57,
@@ -2498,6 +3268,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 46,
+        "y": 76,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         47,
@@ -2524,6 +3303,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+        "x": 2,
+        "y": 58,
+        "size": [
+          24,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         3,
@@ -2550,6 +3338,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 231,
+        "y": 82,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         232,
@@ -2579,6 +3376,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 189,
+        "y": 82,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         190,
@@ -2608,6 +3414,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 148,
+        "y": 79,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         149,
@@ -2638,6 +3453,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+        "x": 107,
+        "y": 75,
+        "size": [
+          24,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         108,
@@ -2664,6 +3488,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+        "x": 105,
+        "y": 49,
+        "size": [
+          24,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         106,
@@ -2690,6 +3523,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 106,
+        "y": 65,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         107,
@@ -2719,6 +3561,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 93,
+        "y": 73,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         94,
@@ -2748,6 +3599,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 46,
+        "y": 76,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         47,
@@ -2774,6 +3634,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+        "x": 56,
+        "y": 55,
+        "size": [
+          24,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         57,
@@ -2800,6 +3669,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+        "x": 2,
+        "y": 58,
+        "size": [
+          24,
+          16
+        ]
+      },
       "group": "balls",
       "ink_bounds": [
         3,
@@ -2840,6 +3718,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/statics/snake.png",
+        "x": 79,
+        "y": 157,
+        "size": [
+          32,
+          24
+        ]
+      },
       "group": "statics",
       "ink_bounds": [
         79,
@@ -2864,6 +3751,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/statics/dog.png",
+        "x": 129,
+        "y": 161,
+        "size": [
+          24,
+          16
+        ]
+      },
       "group": "statics",
       "ink_bounds": [
         130,
@@ -2888,6 +3784,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/statics/platform.png",
+        "x": 117,
+        "y": 137,
+        "size": [
+          24,
+          8
+        ]
+      },
       "group": "statics",
       "ink_bounds": [
         118,
@@ -2914,6 +3819,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/statics/platform_phase_1.png",
+        "x": 153,
+        "y": 137,
+        "size": [
+          16,
+          8
+        ]
+      },
       "group": "statics",
       "ink_bounds": [
         154,
@@ -2940,6 +3854,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/statics/platform_phase_2.png",
+        "x": 165,
+        "y": 142,
+        "size": [
+          16,
+          8
+        ]
+      },
       "group": "statics",
       "ink_bounds": [
         166,
@@ -2965,6 +3888,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/statics/friend.png",
+        "x": 218,
+        "y": 133,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "statics",
       "ink_bounds": [
         219,
@@ -2990,6 +3922,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/statics/friend_platform_extended.png",
+        "x": 205,
+        "y": 157,
+        "size": [
+          24,
+          8
+        ]
+      },
       "group": "statics",
       "ink_bounds": [
         206,
@@ -3014,6 +3955,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/statics/friend_platform_rest.png",
+        "x": 201,
+        "y": 153,
+        "size": [
+          24,
+          8
+        ]
+      },
       "group": "statics",
       "ink_bounds": [
         202,
@@ -3038,12 +3988,21 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/statics/key.png",
+        "x": 57,
+        "y": 170,
+        "size": [
+          24,
+          24
+        ]
+      },
       "group": "statics",
       "ink_bounds": [
         58,
         171,
         75,
-        187
+        188
       ]
     },
     {
@@ -3062,12 +4021,21 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/statics/sword.png",
+        "x": 230,
+        "y": 92,
+        "size": [
+          16,
+          32
+        ]
+      },
       "group": "statics",
       "ink_bounds": [
         231,
         93,
         241,
-        109
+        117
       ]
     },
     {
@@ -3086,12 +4054,21 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/statics/key_on_lock.png",
+        "x": 218,
+        "y": 21,
+        "size": [
+          16,
+          16
+        ]
+      },
       "group": "statics",
       "ink_bounds": [
         219,
         22,
         233,
-        31
+        33
       ]
     },
     {
@@ -3110,6 +4087,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/statics/skull.png",
+        "x": 2,
+        "y": 69,
+        "size": [
+          24,
+          16
+        ]
+      },
       "group": "statics",
       "ink_bounds": [
         3,
@@ -3129,16 +4115,43 @@
       "frame": 18,
       "visible": true,
       "actions": {},
+      "render_scale": [
+        0.85,
+        1.3
+      ],
+      "render_anchor": [
+        540.0,
+        6.200000000000003
+      ],
+      "eyes": [
+        [
+          145,
+          134
+        ],
+        [
+          173,
+          137
+        ]
+      ],
       "screen_offset": [
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/princess/pos1.png",
+        "x": 212,
+        "y": 2,
+        "size": [
+          32,
+          24
+        ]
+      },
       "group": "princess",
       "ink_bounds": [
-        211,
+        214,
         3,
-        243,
-        18
+        241,
+        23
       ]
     },
     {
@@ -3151,15 +4164,42 @@
       "y": 115,
       "frame": 19,
       "actions": {},
+      "render_scale": [
+        0.85,
+        1.3
+      ],
+      "render_anchor": [
+        557.0,
+        163.25
+      ],
+      "eyes": [
+        [
+          147,
+          207
+        ],
+        [
+          171,
+          210
+        ]
+      ],
       "screen_offset": [
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/princess/pos2.png",
+        "x": 222,
+        "y": 19,
+        "size": [
+          32,
+          32
+        ]
+      },
       "group": "princess",
       "ink_bounds": [
-        221,
-        25,
-        255,
+        223,
+        20,
+        252,
         46
       ]
     },
@@ -3178,6 +4218,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/locks/lock1.png",
+        "x": 209,
+        "y": 5,
+        "size": [
+          16,
+          8
+        ]
+      },
       "group": "locks",
       "ink_bounds": [
         210,
@@ -3201,6 +4250,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/locks/lock1.png",
+        "x": 243,
+        "y": 4,
+        "size": [
+          16,
+          8
+        ]
+      },
       "group": "locks",
       "ink_bounds": [
         244,
@@ -3224,6 +4282,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/locks/lock1.png",
+        "x": 211,
+        "y": 15,
+        "size": [
+          16,
+          8
+        ]
+      },
       "group": "locks",
       "ink_bounds": [
         212,
@@ -3247,6 +4314,15 @@
         0,
         0
       ],
+      "native_art": {
+        "file": "sprites/locks/lock1.png",
+        "x": 243,
+        "y": 12,
+        "size": [
+          16,
+          8
+        ]
+      },
       "group": "locks",
       "ink_bounds": [
         244,

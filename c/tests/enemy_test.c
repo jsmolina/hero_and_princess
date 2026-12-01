@@ -14,6 +14,12 @@ static void reset(Enemies *enemies) {
     enemies_start(enemies);
 }
 
+static uint8_t monkey_blocking(const Enemies *enemies) {
+    HeroObstacles obstacles;
+    enemies_obstacles(enemies, &obstacles);
+    return obstacles.monkey;
+}
+
 static void test_bird_and_balls(void) {
     Enemies enemies;
     EnemyEffects effects;
@@ -69,19 +75,19 @@ static void test_monkey(void) {
     reset(&enemies);
     enemies_change_floor(&enemies, 3);
     for (stage = MONKEY_LEFT; stage <= MONKEY_RIGHT; ++stage) {
-        assert(enemies_blocking(&enemies) == stage);
+        assert(monkey_blocking(&enemies) == stage);
         for (hit = 1; hit < MONKEY_HITS; ++hit) {
             enemies_sword_hit(&enemies);
-            assert(enemies_blocking(&enemies) == stage);
+            assert(monkey_blocking(&enemies) == stage);
         }
         enemies_sword_hit(&enemies);
     }
-    assert(enemies.stun_ticks == 32 && enemies_blocking(&enemies) == MONKEY_NONE);
+    assert(enemies.stun_ticks == 32 && monkey_blocking(&enemies) == MONKEY_NONE);
     assert(enemies.arm == ENEMY_NONE);
     tick(&enemies, HERO_POS27, 7750);
     assert(enemies.stun_ticks == 1);
     assert(tick(&enemies, HERO_POS27, 250).hit == ENEMY_KILL);
-    assert(enemies_blocking(&enemies) == MONKEY_RIGHT);
+    assert(monkey_blocking(&enemies) == MONKEY_RIGHT);
     enemies_change_floor(&enemies, 2);
     assert(enemies.node == PATROL_LEFT && !enemies.stun_ticks);
     enemies_change_floor(&enemies, 3);
@@ -123,6 +129,80 @@ static void start(Game *game) {
     update(game, 0, 20);
 }
 
+static void test_entering_ball_kills(void) {
+    static const uint8_t states[] = { HERO_POS17, HERO_POS19, HERO_POS21, HERO_POS22 };
+    static const uint8_t balls[] = { BALL_HTTOPSCREENRIGHT1, BALL_HTTOPSCREENRIGHT0,
+                                    BALL_HTTOPSCREENLEFT1, BALL_HTTOPSCREENLEFT2 };
+    Game game;
+    GameEffects effects;
+    GameInput left = { BUTTON_LEFT, 0, 0, 0 };
+    uint8_t i, slot;
+    for (slot = 0; slot < 2; ++slot) {
+        for (i = 0; i < sizeof(states); ++i) {
+            start(&game);
+            game.hero.state = states[i];
+            game.hero.floor = 2;
+            enemies_change_floor(&game.enemies, 2);
+            game.enemies.paused = 1;
+            game.enemies.balls[slot] = balls[i];
+            game_update(&game, &left, 20, &effects);
+            assert(game.hero.state == hero_nodes[states[i]].input[HERO_LEFT].target);
+            assert(game.hero.dead && game.hero.lives == 2 && effects.sound == SOUND_DEATH);
+            update(&game, BUTTON_LEFT, 250);
+            assert(game.hero.dead && game.hero.lives == 2); /* One life per collision. */
+        }
+    }
+    /* A repeat must collide at the occupied pose before it can skip past it. */
+    start(&game);
+    game.hero.state = HERO_POS17;
+    game.hero.floor = 2;
+    enemies_change_floor(&game.enemies, 2);
+    game.enemies.paused = 1;
+    game.enemies.balls[1] = BALL_HTTOPSCREENRIGHT0;
+    update(&game, BUTTON_LEFT, 250);
+    assert(game.hero.state == HERO_POS21 && game.hero.dead && game.hero.lives == 2);
+
+    /* Jump over the ball, then cross once it has passed underneath. */
+    start(&game);
+    game.hero.state = HERO_POS17;
+    game.hero.floor = 2;
+    game.hero.has_sword = 1;
+    enemies_change_floor(&game.enemies, 2);
+    game.enemies.paused = 1;
+    game.enemies.balls[0] = BALL_HTTOPSCREENRIGHT1;
+    press(&game, BUTTON_ACTION);
+    assert(game.hero.state == HERO_POS18 && game.hero.lives == 3);
+    game.enemies.balls[0] = BALL_HTTOPSCREENRIGHT2;
+    press(&game, BUTTON_LEFT);
+    assert(game.hero.state == HERO_POS19 && !game.hero.dead && game.hero.lives == 3);
+    game.hero.state = HERO_POS17;
+    game.enemies.balls[0] = BALL_HTTOPSCREENRIGHT1;
+    press(&game, BUTTON_RIGHT);
+    assert(game.hero.state == HERO_POS16_1 && !game.hero.has_sword && !game.hero.dead);
+
+    /* Entering an occupied pose from the other direction also kills. */
+    start(&game);
+    game.hero.state = HERO_POS21;
+    game.hero.floor = 2;
+    enemies_change_floor(&game.enemies, 2);
+    game.enemies.paused = 1;
+    game.enemies.balls[0] = BALL_HTTOPSCREENRIGHT1;
+    press(&game, BUTTON_RIGHT);
+    assert(game.hero.state == HERO_POS19 && game.hero.dead && game.hero.lives == 2);
+
+    /* Automatic landing must check the same collision immediately. */
+    start(&game);
+    game.hero.state = HERO_POS18;
+    game.hero.floor = 2;
+    game.hero.automatic_ticks = 80;
+    game.hero.fast_ticks = 24;
+    enemies_change_floor(&game.enemies, 2);
+    game.enemies.paused = 1;
+    game.enemies.balls[1] = BALL_HTTOPSCREENRIGHT2;
+    update(&game, 0, 10);
+    assert(game.hero.state == HERO_POS17 && game.hero.dead && game.hero.lives == 2);
+}
+
 static void test_game_integration(void) {
     Game game;
     uint8_t stage, hit;
@@ -161,7 +241,8 @@ static void test_game_integration(void) {
 int main(void) {
     test_bird_and_balls();
     test_monkey();
+    test_entering_ball_kills();
     test_game_integration();
-    puts("Enemies: bird/ball hazards, floor routes, throw slots, monkey timing, nine-hit stages, recovery, knockback and retry passed");
+    puts("Enemies: immediate ball collisions, safe jumps/retreat, bird/ball hazards, floor routes, throw slots, monkey timing, nine-hit stages, recovery, knockback and retry passed");
     return 0;
 }

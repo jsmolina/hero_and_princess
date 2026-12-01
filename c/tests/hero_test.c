@@ -3,6 +3,11 @@
 #include <stdio.h>
 #include <string.h>
 
+static void update_hero(Hero *hero, uint8_t buttons, uint16_t ms, uint8_t monkey, HeroEffects *effects) {
+    const HeroObstacles obstacles = { monkey, { HERO_NO_STATE, HERO_NO_STATE } };
+    hero_update(hero, buttons, ms, &obstacles, effects);
+}
+
 static void tick(Game *game, uint8_t buttons, uint16_t ms) {
     GameInput input = { buttons, 0, 0, 0 };
     GameEffects effects;
@@ -65,26 +70,26 @@ static void test_sword_and_guards(void) {
     hero_start(&hero);
     hero.state = HERO_POS16;
     memset(&effects, 0, sizeof(effects));
-    hero_update(&hero, BUTTON_RIGHT, 20, MONKEY_NONE, &effects);
+    update_hero(&hero, BUTTON_RIGHT, 20, MONKEY_NONE, &effects);
     assert(hero.has_sword && hero.state == HERO_POS16 && effects.sound == SOUND_TAKE_SWORD);
-    hero_update(&hero, 0, 1000, MONKEY_NONE, &effects);
+    update_hero(&hero, 0, 1000, MONKEY_NONE, &effects);
     assert(hero.state == HERO_POS17 && hero.item_pose == SWORD_POS17);
     hero.state = HERO_POS24; hero.item_pose = SWORD_POS24;
     hero.previous_action = HERO_IDLE;
-    hero_update(&hero, BUTTON_RIGHT, 20, MONKEY_LEFT, &effects);
+    update_hero(&hero, BUTTON_RIGHT, 20, MONKEY_LEFT, &effects);
     assert(hero.state == HERO_POS24);
-    hero_update(&hero, 0, 20, MONKEY_NONE, &effects);
-    hero_update(&hero, BUTTON_RIGHT, 20, MONKEY_NONE, &effects);
+    update_hero(&hero, 0, 20, MONKEY_NONE, &effects);
+    update_hero(&hero, BUTTON_RIGHT, 20, MONKEY_NONE, &effects);
     assert(hero.state == HERO_POS25);
-    hero_update(&hero, 0, 20, MONKEY_NONE, &effects);
-    hero_update(&hero, BUTTON_ACTION, 20, MONKEY_MIDDLE, &effects);
+    update_hero(&hero, 0, 20, MONKEY_NONE, &effects);
+    update_hero(&hero, BUTTON_ACTION, 20, MONKEY_MIDDLE, &effects);
     assert(hero.state == HERO_POS25 && hero.item_pose == SWORD_POS25_2 && effects.sword_hit);
-    hero_update(&hero, 0, 20, MONKEY_NONE, &effects);
-    hero_update(&hero, BUTTON_ACTION, 20, MONKEY_MIDDLE, &effects);
+    update_hero(&hero, 0, 20, MONKEY_NONE, &effects);
+    update_hero(&hero, BUTTON_ACTION, 20, MONKEY_MIDDLE, &effects);
     assert(hero.item_pose == SWORD_POS25);
     hero.state = HERO_POS17;
     hero.previous_action = HERO_IDLE;
-    hero_update(&hero, BUTTON_RIGHT, 20, MONKEY_NONE, &effects);
+    update_hero(&hero, BUTTON_RIGHT, 20, MONKEY_NONE, &effects);
     assert(hero.state == HERO_POS16_1 && !hero.has_sword && hero.floor == 1);
 }
 

@@ -8,7 +8,8 @@ import numpy as np
 from PIL import Image, ImageDraw
 from scipy.ndimage import binary_closing, binary_fill_holes
 
-from convert_statics import rasterize_pose, seal_sprite_mask, encode_mask2
+from convert_statics import seal_sprite_mask, encode_mask2
+from editable_graphics import read_sprite
 
 PORT = Path(__file__).resolve().parents[1]
 
@@ -55,8 +56,6 @@ def main():
     args = parser.parse_args()
     check_examples()
     poses = json.loads((PORT / 'assets/pose-layout-report.json').read_text())['poses']
-    sheets = {name: Image.open(PORT.parent / 'public/assets' / filename).convert('RGBA')
-              for name, filename in (('hero','spritesheet.png'),('others','spritesheet_others.png'))}
     before = np.load(args.compare) if args.compare else None
     atlas = Image.new('RGB', (12*80, ((len(poses)+11)//12)*72), 'white')
     labels = ImageDraw.Draw(atlas)
@@ -64,7 +63,7 @@ def main():
     checker = np.where(((xx//2 + yy//2) & 1), 120, 195).astype(np.uint8)
     changed, added, records = 0, 0, []
     for i, pose in enumerate(poses):
-        ink, mask, x, y = rasterize_pose(sheets[pose['sheet']], pose)
+        ink, mask, x, y = read_sprite(pose)
         assert not np.any(ink & ~mask), (pose['id'], 'unmasked ink')
         assert np.array_equal(binary_fill_holes(mask), mask), (pose['id'], 'transparent hole')
         assert np.array_equal(reference_seal(mask), mask), (pose['id'], 'open pixel gap')

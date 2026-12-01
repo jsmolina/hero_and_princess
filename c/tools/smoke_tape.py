@@ -8,7 +8,7 @@ import shutil
 import subprocess
 
 from check_graphics import read_symbols, check_memory
-from smoke_game import check_eyes
+from smoke_game import check_pose_pixels
 from spectrum import decode_screen
 
 PORT = Path(__file__).resolve().parents[1]
@@ -54,11 +54,12 @@ def main():
     memory[0x5b80:0x5b89] = bytes([0x31,0xf0,0x5f,0xed,0x56,0xfb,0xc3,origin&255,origin>>8])
     memory[0xe000:0xe040] = bytes([0xa5])*64
     source.write_bytes(memory)
-    subprocess.run(['z88dk-ticks','-mz80','-rom','4000','-pc','5b80','-end','ffff','-int','69888',
+    result = subprocess.run(['z88dk-ticks','-mz80','-rom','4000','-pc','5b80','-end','ffff','-int','69888',
                     '-counter','60000000','-iochar','254','-output',str(dump),str(source)],
                    input=bytes([254])*300 + bytes([255])*300 + bytes([254])*300
                          + bytes([255])*300 + bytes([247])*300,
                    capture_output=True, check=True, timeout=45)
+    assert b'\x1f' in result.stdout and b'\x0f' in result.stdout, 'No beeper speaker transitions in the playable build'
     actual = dump.read_bytes()
     assert int.from_bytes(actual[0x10016:0x10018],'little') == 0x5c3a
     assert actual[0xe000:0xe040] == memory[0xe000:0xe040]
@@ -67,7 +68,7 @@ def main():
     assert int.from_bytes(actual[0x5c78:0x5c7b],'little') > frames + 20
     screen = actual[0x4000:0x5b00]
     poses = json.loads((PORT / 'assets/pose-layout-report.json').read_text())['poses']
-    check_eyes(screen, next(p for p in poses if p['id'] == 'hero.positions.pos1'))
+    check_pose_pixels(screen, next(p for p in poses if p['id'] == 'hero.positions.pos1'))
     decode_screen(screen).resize((768,576),resample=0).save(PORT / 'assets/preview/gameplay-3x.png')
     print('TAP: valid blocks, menu selection, movement, R reset, sound and live ROM interrupts passed')
 

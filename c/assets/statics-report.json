@@ -1,5 +1,6 @@
 {
-  "sprite_bytes": 1888,
+  "sprite_bytes": 1732,
+  "shared_guard_bytes": 188,
   "upper_platform": {
     "y": 89,
     "height": 2
@@ -130,9 +131,9 @@
         230,
         92,
         16,
-        24
+        32
       ],
-      "bytes": 144
+      "bytes": 176
     },
     {
       "name": "skull",

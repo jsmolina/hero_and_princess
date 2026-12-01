@@ -4,9 +4,8 @@ import json
 from pathlib import Path
 import numpy as np
 
-from PIL import Image
-
-from convert_statics import encode_mask2, rasterize_pose
+from convert_statics import encode_mask2, append_mask2
+from editable_graphics import read_sprite
 
 
 def identifier(prefix, name):
@@ -59,8 +58,6 @@ def export_player(root, build_dir, c_array, compress):
         " };\nconst uint8_t sword_swing_next[SWORD_POSE_COUNT] = { " + ", ".join(swing_map) + " };\n")
     (assets / "player-fsm.json").write_text(json.dumps(report, indent=2) + "\n")
 
-    sheets = {"hero": Image.open(root / "public/assets/spritesheet.png").convert("RGBA"),
-              "others": Image.open(root / "public/assets/spritesheet_others.png").convert("RGBA")}
     native = {p["id"]: p for p in layout}
     arrays, tables, cache, maxima = [], {}, {}, {}
     for group, poses in (("hero", body), ("item", swords)):
@@ -68,7 +65,7 @@ def export_player(root, build_dir, c_array, compress):
         maximum = 0
         for source in poses:
             pose = native[source["id"]]
-            black, opaque, x, y = rasterize_pose(sheets[pose["sheet"]], pose)
+            black, opaque, x, y = read_sprite(pose)
             height, width = black.shape
             raw = bytes(encode_mask2(black, opaque))
             maximum = max(maximum, len(raw))
@@ -93,9 +90,13 @@ def export_player(root, build_dir, c_array, compress):
         '\n};\nconst PackedPose item_poses[SWORD_POSE_COUNT] = {\n' + ",\n".join(tables["item"]) + '\n};\n')
 
     world = [p for p in layout if p["group"] in ("princess", "locks", "status")]
-    world_defs, world_arrays, world_cache = [], [], {}
+    world_defs, world_cache = [], {}
+    # Each MASK2 artwork ends in the same transparent guard that the next
+    # artwork needs before its first column. Share it in one immutable pool.
+    guard = bytes((255, 0) * 8)
+    world_pixels = bytearray(guard)
     for pose in world:
-        black, opaque, x, y = rasterize_pose(sheets["others"], pose)
+        black, opaque, x, y = read_sprite(pose)
         # A white halo may start above the screen even when all ink fits. JSP's
         # position fields are unsigned, so discard that off-screen padding.
         if y < 0:
@@ -105,10 +106,8 @@ def export_player(root, build_dir, c_array, compress):
         height, width = black.shape
         raw = bytes(encode_mask2(black, opaque))
         if raw not in world_cache:
-            name = f"world_art_{len(world_cache)}"
-            world_arrays.append(c_array(name, list(raw)))
-            world_cache[raw] = name
-        world_defs.append(f"    {{ {world_cache[raw]} + 16, {x}, {y}, {height // 8}, {width // 8} }}")
+            world_cache[raw] = append_mask2(world_pixels, raw)
+        world_defs.append(f"    {{ world_pixels + {world_cache[raw]}, {x}, {y}, {height // 8}, {width // 8} }}")
     # Named indices avoid relying on grouping/inventory enumeration order.
     names = []
     for i, p in enumerate(world):
@@ -116,6 +115,6 @@ def export_player(root, build_dir, c_array, compress):
         names.append(f"    WORLD_{name} = {i},")
     (build_dir / "world_graphics.h").write_text('#ifndef HP_WORLD_GRAPHICS_H\n#define HP_WORLD_GRAPHICS_H\n#include "statics_graphics.h"\nenum {\n' +
         "\n".join(names) + f'\n    WORLD_COUNT = {len(world)}\n}};\nextern const StaticPose world_poses[WORLD_COUNT];\n#endif\n')
-    (build_dir / "world_graphics.c").write_text('#include "world_graphics.h"\n\n' + "\n".join(world_arrays) +
+    (build_dir / "world_graphics.c").write_text('#include "world_graphics.h"\n\n' + c_array('world_pixels', list(world_pixels)) +
         '\nconst StaticPose world_poses[WORLD_COUNT] = {\n' + ",\n".join(world_defs) + '\n};\n')
     print(f"Player: {len(body)} FSM states, {len(swords)} item poses, {len(cache)} compressed artworks")

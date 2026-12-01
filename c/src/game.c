@@ -18,6 +18,7 @@ static void start_game(Game *game) {
 
 void game_update(Game *game, const GameInput *input, uint16_t elapsed_ms, GameEffects *effects) {
     HeroEffects hero_effects;
+    HeroObstacles obstacles;
     EnemyEffects enemy_effects = { 0, 0 };
     uint8_t was_dead;
     memset(effects, 0, sizeof(*effects));
@@ -65,7 +66,8 @@ void game_update(Game *game, const GameInput *input, uint16_t elapsed_ms, GameEf
     }
     memset(&hero_effects, 0, sizeof(hero_effects));
     was_dead = game->hero.dead;
-    hero_update(&game->hero, input->buttons, elapsed_ms, enemies_blocking(&game->enemies), &hero_effects);
+    enemies_obstacles(&game->enemies, &obstacles);
+    hero_update(&game->hero, input->buttons, elapsed_ms, &obstacles, &hero_effects);
     if (was_dead && !game->hero.dead) {
         enemies_start(&game->enemies);
         game->platform_ms = game->platform_phase = 0;
@@ -85,7 +87,7 @@ void game_update(Game *game, const GameInput *input, uint16_t elapsed_ms, GameEf
     if (!game->hero.dead) {
         enemies_update(&game->enemies, game->hero.state, elapsed_ms, &enemy_effects);
         if (enemy_effects.hit == ENEMY_KILL) hero_die(&game->hero, &hero_effects);
-        else if (enemy_effects.hit == ENEMY_PUSH) hero_knock_back(&game->hero, &hero_effects);
+        else if (enemy_effects.hit == ENEMY_PUSH) hero_knock_back(&game->hero, &obstacles, &hero_effects);
     }
     if (game->hero.dead) game->enemies.paused = 1;
     if (game->hero.game_over) {

@@ -27,10 +27,15 @@ typedef struct {
     SoundId sound;
 } HeroEffects;
 
+/* A snapshot of enemy obstacles, expressed in the hero's FSM states. */
+typedef struct {
+    uint8_t monkey, ball_victims[2];
+} HeroObstacles;
+
 void hero_start(Hero *hero);
 void hero_retry(Hero *hero);
 void hero_die(Hero *hero, HeroEffects *effects);
-void hero_knock_back(Hero *hero, HeroEffects *effects);
-void hero_update(Hero *hero, uint8_t buttons, uint16_t elapsed_ms, uint8_t monkey, HeroEffects *effects);
+void hero_knock_back(Hero *hero, const HeroObstacles *obstacles, HeroEffects *effects);
+void hero_update(Hero *hero, uint8_t buttons, uint16_t elapsed_ms, const HeroObstacles *obstacles, HeroEffects *effects);
 
 #endif

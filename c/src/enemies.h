@@ -21,7 +21,7 @@ typedef struct { uint8_t changed, hit; } EnemyEffects;
 
 void enemies_start(Enemies *enemies);
 void enemies_change_floor(Enemies *enemies, uint8_t floor);
-uint8_t enemies_blocking(const Enemies *enemies);
+void enemies_obstacles(const Enemies *enemies, HeroObstacles *obstacles);
 void enemies_sword_hit(Enemies *enemies);
 void enemies_update(Enemies *enemies, uint8_t hero_state, uint16_t elapsed_ms, EnemyEffects *effects);
 #endif

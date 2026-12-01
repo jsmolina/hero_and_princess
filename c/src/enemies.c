@@ -38,8 +38,13 @@ void enemies_change_floor(Enemies *enemies, uint8_t floor) {
     }
 }
 
-uint8_t enemies_blocking(const Enemies *enemies) {
-    return enemies->stun_ticks ? MONKEY_NONE : monkey_node(enemies)->body + MONKEY_LEFT;
+void enemies_obstacles(const Enemies *enemies, HeroObstacles *obstacles) {
+    uint8_t i;
+    obstacles->monkey = enemies->stun_ticks ? MONKEY_NONE : monkey_node(enemies)->body + MONKEY_LEFT;
+    for (i = 0; i < 2; ++i) {
+        uint8_t ball = enemies->balls[i];
+        obstacles->ball_victims[i] = ball == ENEMY_NONE ? HERO_NO_STATE : ball_nodes[ball].victim;
+    }
 }
 
 void enemies_sword_hit(Enemies *enemies) {
