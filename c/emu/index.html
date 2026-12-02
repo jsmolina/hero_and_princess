@@ -1,0 +1,10 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Hero and princess</title>
+<script>
+// itch.io opens index.html without parameters. zx84 remembers its last model in localStorage and
+// stays black if it starts up as a 48K: start it as a 128K, then ?model=48k switches it.
+// Game tape (?ts= skips the browser cache), auto-loaded, screen only.
+try { localStorage.setItem('zx84-model', '128k'); } catch (e) {}
+location.replace('zx84.html?model=48k&tape=hero.tap%3Fts%3D' + Date.now() + '&boot&kiosk');
+</script>

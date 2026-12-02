@@ -1,0 +1,269 @@
+[
+  {
+    "name": "pos1",
+    "state": 0,
+    "actions": {
+      "right": "pos2"
+    }
+  },
+  {
+    "name": "pos2",
+    "state": 1,
+    "actions": {
+      "jump": "pos3",
+      "left": "pos1",
+      "right": "take:key"
+    }
+  },
+  {
+    "name": "pos3",
+    "state": 2,
+    "actions": {
+      "right": "pos4",
+      "noAction": "pos2"
+    }
+  },
+  {
+    "name": "pos4",
+    "state": 3,
+    "actions": {
+      "jump": "pos5",
+      "left": "pos3"
+    }
+  },
+  {
+    "name": "pos5",
+    "state": 4,
+    "actions": {
+      "right": "pos6",
+      "noAction": "pos4"
+    }
+  },
+  {
+    "name": "pos5_1",
+    "state": 5,
+    "actions": {
+      "right": "pos6",
+      "noAction": "pos4"
+    }
+  },
+  {
+    "name": "pos6",
+    "state": 6,
+    "actions": {
+      "jump": "pos8",
+      "left": "pos5_1"
+    }
+  },
+  {
+    "name": "pos7",
+    "state": 7,
+    "actions": {
+      "death": true
+    }
+  },
+  {
+    "name": "pos8",
+    "state": 8,
+    "actions": {
+      "right": "pos9",
+      "noAction": "pos9"
+    }
+  },
+  {
+    "name": "pos8_1",
+    "state": 9,
+    "actions": {
+      "noAction": "pos6"
+    }
+  },
+  {
+    "name": "pos9",
+    "state": 10,
+    "actions": {
+      "right": "pos10",
+      "left": "pos7",
+      "jump": "pos8_1"
+    }
+  },
+  {
+    "name": "pos10",
+    "state": 11,
+    "actions": {
+      "right": "pos11",
+      "jump": "pos12",
+      "left": "pos9"
+    }
+  },
+  {
+    "name": "pos11",
+    "state": 12,
+    "actions": {
+      "death": true
+    }
+  },
+  {
+    "name": "pos12",
+    "state": 13,
+    "actions": {
+      "noAction": "pos13"
+    }
+  },
+  {
+    "name": "pos12_1",
+    "state": 14,
+    "actions": {
+      "noAction": "pos10"
+    }
+  },
+  {
+    "name": "pos13",
+    "state": 15,
+    "actions": {
+      "noAction": "pos14"
+    }
+  },
+  {
+    "name": "pos13_1",
+    "state": 16,
+    "actions": {
+      "noAction": "pos12_1"
+    }
+  },
+  {
+    "name": "pos14",
+    "state": 17,
+    "actions": {
+      "noAction": "pos15"
+    }
+  },
+  {
+    "name": "pos14_1",
+    "state": 18,
+    "actions": {
+      "noAction": "pos13_1"
+    }
+  },
+  {
+    "name": "pos15",
+    "state": 19,
+    "actions": {
+      "noAction": "pos16"
+    }
+  },
+  {
+    "name": "pos15_1",
+    "state": 20,
+    "actions": {
+      "noAction": "pos14_1"
+    }
+  },
+  {
+    "name": "pos16",
+    "state": 21,
+    "actions": {
+      "noAction": "pos17",
+      "right": "take:sword"
+    }
+  },
+  {
+    "name": "pos16_1",
+    "state": 22,
+    "actions": {
+      "noAction": "pos15_1"
+    }
+  },
+  {
+    "name": "pos17",
+    "state": 23,
+    "actions": {
+      "left": "pos19",
+      "jump": "pos18",
+      "right": "pos16_1"
+    }
+  },
+  {
+    "name": "pos18",
+    "state": 24,
+    "actions": {
+      "noAction": "pos17",
+      "left": "pos19"
+    }
+  },
+  {
+    "name": "pos19",
+    "state": 25,
+    "actions": {
+      "left": "pos21",
+      "jump": "pos20",
+      "right": "pos17"
+    }
+  },
+  {
+    "name": "pos20",
+    "state": 26,
+    "actions": {
+      "noAction": "pos19",
+      "left": "pos20"
+    }
+  },
+  {
+    "name": "pos21",
+    "state": 27,
+    "actions": {
+      "left": "pos22",
+      "right": "pos19"
+    }
+  },
+  {
+    "name": "pos22",
+    "state": 28,
+    "actions": {
+      "left": "pos23",
+      "right": "pos21"
+    }
+  },
+  {
+    "name": "pos23",
+    "state": 29,
+    "actions": {
+      "up": "pos24",
+      "right": "pos22"
+    }
+  },
+  {
+    "name": "pos24",
+    "state": 30,
+    "actions": {
+      "right": "cond:pos25",
+      "down": "pos23",
+      "jump": "fight:sword"
+    }
+  },
+  {
+    "name": "pos25",
+    "state": 31,
+    "actions": {
+      "right": "cond:pos26",
+      "left": "pos24",
+      "jump": "fight:sword"
+    }
+  },
+  {
+    "name": "pos26",
+    "state": 32,
+    "actions": {
+      "right": "cond:pos27",
+      "left": "pos25",
+      "jump": "fight:sword"
+    }
+  },
+  {
+    "name": "pos27",
+    "state": 33,
+    "actions": {
+      "right": "take:openKey",
+      "left": "pos26"
+    }
+  }
+]

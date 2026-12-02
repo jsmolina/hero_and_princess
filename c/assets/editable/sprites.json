@@ -1,0 +1,955 @@
+{
+  "format": 1,
+  "poses": {
+    "hero.faces.face1": {
+      "file": "sprites/status/face1.png",
+      "x": 34,
+      "y": 3,
+      "size": [
+        8,
+        8
+      ]
+    },
+    "hero.faces.face2": {
+      "file": "sprites/status/face1.png",
+      "x": 42,
+      "y": 3,
+      "size": [
+        8,
+        8
+      ]
+    },
+    "hero.faces.face3": {
+      "file": "sprites/status/face1.png",
+      "x": 50,
+      "y": 3,
+      "size": [
+        8,
+        8
+      ]
+    },
+    "hero.faces.gameA": {
+      "file": "sprites/status/gameA.png",
+      "x": 3,
+      "y": 3,
+      "size": [
+        32,
+        8
+      ]
+    },
+    "hero.swordPositions.pos17": {
+      "file": "sprites/sword/pos17.png",
+      "x": 193,
+      "y": 69,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "hero.swordPositions.pos18": {
+      "file": "sprites/sword/pos17.png",
+      "x": 185,
+      "y": 45,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "hero.swordPositions.pos19": {
+      "file": "sprites/sword/pos17.png",
+      "x": 154,
+      "y": 69,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "hero.swordPositions.pos20": {
+      "file": "sprites/sword/pos20.png",
+      "x": 138,
+      "y": 52,
+      "size": [
+        16,
+        8
+      ]
+    },
+    "hero.swordPositions.pos21": {
+      "file": "sprites/sword/pos21.png",
+      "x": 148,
+      "y": 65,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "hero.swordPositions.pos22": {
+      "file": "sprites/sword/pos22.png",
+      "x": 89,
+      "y": 65,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "hero.swordPositions.pos23": {
+      "file": "sprites/sword/pos23.png",
+      "x": 18,
+      "y": 59,
+      "size": [
+        8,
+        16
+      ]
+    },
+    "hero.swordPositions.pos24": {
+      "file": "sprites/sword/pos24.png",
+      "x": 19,
+      "y": 19,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "hero.swordPositions.pos24_2": {
+      "file": "sprites/sword/pos22.png",
+      "x": 24,
+      "y": 32,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "hero.swordPositions.pos25": {
+      "file": "sprites/sword/pos25.png",
+      "x": 80,
+      "y": 17,
+      "size": [
+        8,
+        16
+      ]
+    },
+    "hero.swordPositions.pos25_2": {
+      "file": "sprites/sword/pos25_2.png",
+      "x": 88,
+      "y": 29,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "hero.swordPositions.pos26": {
+      "file": "sprites/sword/pos26.png",
+      "x": 149,
+      "y": 7,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "hero.swordPositions.pos26_2": {
+      "file": "sprites/sword/pos26_2.png",
+      "x": 154,
+      "y": 18,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "hero.positions.pos1": {
+      "file": "sprites/hero/pos1.png",
+      "x": 8,
+      "y": 163,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "hero.positions.pos2": {
+      "file": "sprites/hero/pos2.png",
+      "x": 34,
+      "y": 168,
+      "size": [
+        32,
+        24
+      ]
+    },
+    "hero.positions.pos3": {
+      "file": "sprites/hero/pos3.png",
+      "x": 16,
+      "y": 126,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "hero.positions.pos4": {
+      "file": "sprites/hero/pos4.png",
+      "x": 38,
+      "y": 129,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "hero.positions.pos5": {
+      "file": "sprites/hero/pos5.png",
+      "x": 30,
+      "y": 100,
+      "size": [
+        40,
+        32
+      ]
+    },
+    "hero.positions.pos5_1": {
+      "file": "sprites/hero/pos5.png",
+      "x": 30,
+      "y": 100,
+      "size": [
+        40,
+        32
+      ]
+    },
+    "hero.positions.pos6": {
+      "file": "sprites/hero/pos6.png",
+      "x": 72,
+      "y": 113,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "hero.positions.pos7": {
+      "file": "sprites/hero/pos7.png",
+      "x": 99,
+      "y": 154,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "hero.positions.pos8": {
+      "file": "sprites/hero/pos8.png",
+      "x": 95,
+      "y": 91,
+      "size": [
+        32,
+        24
+      ]
+    },
+    "hero.positions.pos8_1": {
+      "file": "sprites/hero/pos8.png",
+      "x": 95,
+      "y": 91,
+      "size": [
+        32,
+        24
+      ]
+    },
+    "hero.positions.pos9": {
+      "file": "sprites/hero/pos9.png",
+      "x": 112,
+      "y": 114,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "hero.positions.pos10": {
+      "file": "sprites/hero/pos10.png",
+      "x": 136,
+      "y": 112,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "hero.positions.pos11": {
+      "file": "sprites/hero/pos11.png",
+      "x": 150,
+      "y": 150,
+      "size": [
+        40,
+        24
+      ]
+    },
+    "hero.positions.pos12": {
+      "file": "sprites/hero/pos12.png",
+      "x": 166,
+      "y": 99,
+      "size": [
+        32,
+        24
+      ]
+    },
+    "hero.positions.pos12_1": {
+      "file": "sprites/hero/pos12.png",
+      "x": 166,
+      "y": 99,
+      "size": [
+        32,
+        24
+      ]
+    },
+    "hero.positions.pos13": {
+      "file": "sprites/hero/pos13.png",
+      "x": 167,
+      "y": 118,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "hero.positions.pos13_1": {
+      "file": "sprites/hero/pos13.png",
+      "x": 167,
+      "y": 118,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "hero.positions.pos14": {
+      "file": "sprites/hero/pos14.png",
+      "x": 183,
+      "y": 132,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "hero.positions.pos14_1": {
+      "file": "sprites/hero/pos14.png",
+      "x": 183,
+      "y": 132,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "hero.positions.pos15": {
+      "file": "sprites/hero/pos15.png",
+      "x": 191,
+      "y": 116,
+      "size": [
+        40,
+        24
+      ]
+    },
+    "hero.positions.pos15_1": {
+      "file": "sprites/hero/pos15.png",
+      "x": 191,
+      "y": 116,
+      "size": [
+        40,
+        24
+      ]
+    },
+    "hero.positions.pos16": {
+      "file": "sprites/hero/pos16.png",
+      "x": 200,
+      "y": 91,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "hero.positions.pos16_1": {
+      "file": "sprites/hero/pos16.png",
+      "x": 200,
+      "y": 91,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "hero.positions.pos17": {
+      "file": "sprites/hero/pos17.png",
+      "x": 201,
+      "y": 63,
+      "size": [
+        40,
+        32
+      ]
+    },
+    "hero.positions.pos18": {
+      "file": "sprites/hero/pos18.png",
+      "x": 192,
+      "y": 44,
+      "size": [
+        40,
+        24
+      ]
+    },
+    "hero.positions.pos19": {
+      "file": "sprites/hero/pos19.png",
+      "x": 161,
+      "y": 63,
+      "size": [
+        40,
+        32
+      ]
+    },
+    "hero.positions.pos20": {
+      "file": "sprites/hero/pos20.png",
+      "x": 149,
+      "y": 36,
+      "size": [
+        40,
+        32
+      ]
+    },
+    "hero.positions.pos21": {
+      "file": "sprites/hero/pos21.png",
+      "x": 119,
+      "y": 63,
+      "size": [
+        40,
+        32
+      ]
+    },
+    "hero.positions.pos22": {
+      "file": "sprites/hero/pos22.png",
+      "x": 59,
+      "y": 60,
+      "size": [
+        40,
+        32
+      ]
+    },
+    "hero.positions.pos23": {
+      "file": "sprites/hero/pos23.png",
+      "x": 20,
+      "y": 62,
+      "size": [
+        40,
+        24
+      ]
+    },
+    "hero.positions.pos24": {
+      "file": "sprites/hero/pos24.png",
+      "x": 0,
+      "y": 25,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "hero.positions.pos25": {
+      "file": "sprites/hero/pos25.png",
+      "x": 67,
+      "y": 24,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "hero.positions.pos26": {
+      "file": "sprites/hero/pos26.png",
+      "x": 132,
+      "y": 16,
+      "size": [
+        40,
+        24
+      ]
+    },
+    "hero.positions.pos27": {
+      "file": "sprites/hero/pos27.png",
+      "x": 192,
+      "y": 12,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "enemies.bird.pos1": {
+      "file": "sprites/bird/pos1.png",
+      "x": 166,
+      "y": 88,
+      "size": [
+        32,
+        16
+      ]
+    },
+    "enemies.bird.pos2": {
+      "file": "sprites/bird/pos2.png",
+      "x": 132,
+      "y": 93,
+      "size": [
+        40,
+        24
+      ]
+    },
+    "enemies.bird.pos3": {
+      "file": "sprites/bird/pos3.png",
+      "x": 115,
+      "y": 98,
+      "size": [
+        32,
+        24
+      ]
+    },
+    "enemies.bird.pos4": {
+      "file": "sprites/bird/pos4.png",
+      "x": 73,
+      "y": 94,
+      "size": [
+        24,
+        24
+      ]
+    },
+    "enemies.bird.pos5": {
+      "file": "sprites/bird/pos5.png",
+      "x": 26,
+      "y": 92,
+      "size": [
+        32,
+        16
+      ]
+    },
+    "enemies.monkey.left": {
+      "file": "sprites/monkey/left.png",
+      "x": 32,
+      "y": 25,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "enemies.monkey.middle": {
+      "file": "sprites/monkey/middle.png",
+      "x": 97,
+      "y": 19,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "enemies.monkey.right": {
+      "file": "sprites/monkey/right.png",
+      "x": 164,
+      "y": 7,
+      "size": [
+        32,
+        24
+      ]
+    },
+    "enemies.monkeyArm.leftTake": {
+      "file": "sprites/monkey_arms/leftTake.png",
+      "x": 51,
+      "y": 17,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "enemies.monkeyArm.leftDrop": {
+      "file": "sprites/monkey_arms/leftDrop.png",
+      "x": 60,
+      "y": 31,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "enemies.monkeyArm.leftPunch": {
+      "file": "sprites/monkey_arms/leftPunch.png",
+      "x": 31,
+      "y": 23,
+      "size": [
+        24,
+        16
+      ]
+    },
+    "enemies.monkeyArm.middlePunch": {
+      "file": "sprites/monkey_arms/leftPunch.png",
+      "x": 93,
+      "y": 17,
+      "size": [
+        24,
+        16
+      ]
+    },
+    "enemies.monkeyArm.middleDrop": {
+      "file": "sprites/monkey_arms/leftDrop.png",
+      "x": 120,
+      "y": 23,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "enemies.monkeyArm.middleTake": {
+      "file": "sprites/monkey_arms/leftTake.png",
+      "x": 112,
+      "y": 10,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "enemies.monkeyArm.rightPunch": {
+      "file": "sprites/monkey_arms/rightPunch.png",
+      "x": 166,
+      "y": 6,
+      "size": [
+        16,
+        8
+      ]
+    },
+    "enemies.monkeyArm.rightAngry": {
+      "file": "sprites/monkey_arms/rightAngry.png",
+      "x": 180,
+      "y": 4,
+      "size": [
+        16,
+        8
+      ]
+    },
+    "enemies.monkeyArm.rightTake": {
+      "file": "sprites/monkey_arms/rightTake.png",
+      "x": 180,
+      "y": 0,
+      "size": [
+        16,
+        8
+      ]
+    },
+    "enemies.ball.hBtopScreenFallsMiddle1": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+      "x": 105,
+      "y": 49,
+      "size": [
+        24,
+        16
+      ]
+    },
+    "enemies.ball.hBtopScreenFallsMiddle2": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+      "x": 106,
+      "y": 65,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "enemies.ball.hBdownScreenTop": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+      "x": 65,
+      "y": 93,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "enemies.ball.hBdownScreenMiddle": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+      "x": 57,
+      "y": 121,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "enemies.ball.hBdownScreenCloseToKey": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+      "x": 35,
+      "y": 158,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "enemies.ball.hBtopScreenFallsLeft": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+      "x": 56,
+      "y": 55,
+      "size": [
+        24,
+        16
+      ]
+    },
+    "enemies.ball.hBtopScreenFallsLeftFloor": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+      "x": 46,
+      "y": 76,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "enemies.ball.hBtopScreenOverSkull": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+      "x": 2,
+      "y": 58,
+      "size": [
+        24,
+        16
+      ]
+    },
+    "enemies.ball.hTtopScreenRight3": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+      "x": 231,
+      "y": 82,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "enemies.ball.hTtopScreenRight2": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+      "x": 189,
+      "y": 82,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "enemies.ball.hTtopScreenRight1": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+      "x": 148,
+      "y": 79,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "enemies.ball.hTtopScreenRight0": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+      "x": 107,
+      "y": 75,
+      "size": [
+        24,
+        16
+      ]
+    },
+    "enemies.ball.hTtopScreenFallsMiddle1": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+      "x": 105,
+      "y": 49,
+      "size": [
+        24,
+        16
+      ]
+    },
+    "enemies.ball.hTtopScreenFallsMiddle2": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+      "x": 106,
+      "y": 65,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "enemies.ball.hTtopScreenLeft1": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+      "x": 93,
+      "y": 73,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "enemies.ball.hTtopScreenLeft2": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+      "x": 46,
+      "y": 76,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "enemies.ball.hTtopScreenFallsLeft": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+      "x": 56,
+      "y": 55,
+      "size": [
+        24,
+        16
+      ]
+    },
+    "enemies.ball.hTtopScreenOverSkull": {
+      "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+      "x": 2,
+      "y": 58,
+      "size": [
+        24,
+        16
+      ]
+    },
+    "statics.snake": {
+      "file": "sprites/statics/snake.png",
+      "x": 79,
+      "y": 157,
+      "size": [
+        32,
+        24
+      ]
+    },
+    "statics.dog": {
+      "file": "sprites/statics/dog.png",
+      "x": 129,
+      "y": 161,
+      "size": [
+        24,
+        16
+      ]
+    },
+    "statics.platform": {
+      "file": "sprites/statics/platform.png",
+      "x": 117,
+      "y": 137,
+      "size": [
+        24,
+        8
+      ]
+    },
+    "statics.platform2.pos1": {
+      "file": "sprites/statics/platform_phase_1.png",
+      "x": 153,
+      "y": 137,
+      "size": [
+        16,
+        8
+      ]
+    },
+    "statics.platform2.pos2": {
+      "file": "sprites/statics/platform_phase_2.png",
+      "x": 165,
+      "y": 142,
+      "size": [
+        16,
+        8
+      ]
+    },
+    "statics.friend": {
+      "file": "sprites/statics/friend.png",
+      "x": 218,
+      "y": 133,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "statics.friendPlatform.pos1": {
+      "file": "sprites/statics/friend_platform_extended.png",
+      "x": 205,
+      "y": 157,
+      "size": [
+        24,
+        8
+      ]
+    },
+    "statics.friendPlatform.pos2": {
+      "file": "sprites/statics/friend_platform_rest.png",
+      "x": 201,
+      "y": 153,
+      "size": [
+        24,
+        8
+      ]
+    },
+    "statics.objects.key": {
+      "file": "sprites/statics/key.png",
+      "x": 57,
+      "y": 170,
+      "size": [
+        24,
+        24
+      ]
+    },
+    "statics.objects.sword": {
+      "file": "sprites/statics/sword.png",
+      "x": 230,
+      "y": 92,
+      "size": [
+        16,
+        32
+      ]
+    },
+    "statics.objects.keyOnLock": {
+      "file": "sprites/statics/key_on_lock.png",
+      "x": 218,
+      "y": 21,
+      "size": [
+        16,
+        16
+      ]
+    },
+    "statics.skull": {
+      "file": "sprites/statics/skull.png",
+      "x": 2,
+      "y": 69,
+      "size": [
+        24,
+        16
+      ]
+    },
+    "princess.positions.pos1": {
+      "file": "sprites/princess/pos1.png",
+      "x": 212,
+      "y": 2,
+      "size": [
+        32,
+        24
+      ]
+    },
+    "princess.positions.pos2": {
+      "file": "sprites/princess/pos2.png",
+      "x": 222,
+      "y": 19,
+      "size": [
+        32,
+        32
+      ]
+    },
+    "princess.locks.lock1": {
+      "file": "sprites/locks/lock1.png",
+      "x": 209,
+      "y": 5,
+      "size": [
+        16,
+        8
+      ]
+    },
+    "princess.locks.lock2": {
+      "file": "sprites/locks/lock1.png",
+      "x": 243,
+      "y": 4,
+      "size": [
+        16,
+        8
+      ]
+    },
+    "princess.locks.lock3": {
+      "file": "sprites/locks/lock1.png",
+      "x": 211,
+      "y": 15,
+      "size": [
+        16,
+        8
+      ]
+    },
+    "princess.locks.lock4": {
+      "file": "sprites/locks/lock1.png",
+      "x": 243,
+      "y": 12,
+      "size": [
+        16,
+        8
+      ]
+    }
+  },
+  "statics": {
+    "snake": "statics.snake",
+    "dog": "statics.dog",
+    "platform": "statics.platform",
+    "platform_phase_1": "statics.platform2.pos1",
+    "platform_phase_2": "statics.platform2.pos2",
+    "friend": "statics.friend",
+    "friend_platform_extended": "statics.friendPlatform.pos1",
+    "friend_platform_rest": "statics.friendPlatform.pos2",
+    "key": "statics.objects.key",
+    "sword": "statics.objects.sword",
+    "key_on_lock": "statics.objects.keyOnLock",
+    "skull": "statics.skull"
+  }
+}

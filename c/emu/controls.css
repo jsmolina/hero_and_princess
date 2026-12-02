@@ -1,0 +1,72 @@
+/* d-pad and 1-5 left of the screen, SPACE and H (pause) right of it, so nothing falls below a phone held sideways; below the screen when upright.
+   Touch screens only. */
+body.kiosk {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    align-content: start;
+    gap: 8px 16px;
+    grid-template-areas: "dpad app fire" "keysl app keysr";
+    background: #444;
+}
+@media (orientation: portrait) {
+    body.kiosk {
+        grid-template-areas: "app app" "dpad fire" "keysl keysr";
+    }
+}
+/* zx84 makes #app fill the window height (pushing the controls off-screen) and pads it 20px */
+body.kiosk #app {
+    grid-area: app;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+}
+/* screen size as in emu/: --zoom set by controls.js, 320x240 at 100% */
+body.kiosk #screen {
+    width: calc(320px * var(--zoom)) !important;
+    height: calc(240px * var(--zoom)) !important;
+}
+#dpad, #fire, .keys {
+    display: none;
+}
+@media (pointer: coarse) {
+    #dpad {
+        display: grid;
+    }
+    #fire, .keys {
+        display: block;
+    }
+}
+#dpad {
+    grid-area: dpad;
+    grid-template-columns: repeat(3, 52px);
+    grid-template-areas: ". q ." "o . p" ". a .";
+}
+#dpad button {
+    width: 48px;
+    height: 48px;
+}
+#fire {
+    grid-area: fire;
+    width: 96px;
+    height: 72px;
+}
+#keysl {
+    grid-area: keysl;
+    width: 156px;
+}
+#keysr {
+    grid-area: keysr;
+    width: 96px;
+}
+.keys {
+    text-align: center;
+}
+#dpad button, #fire, .keys button {
+    font: 18px sans-serif;
+    min-width: 44px;
+    margin: 4px 2px;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+}

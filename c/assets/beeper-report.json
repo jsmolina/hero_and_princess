@@ -1,0 +1,389 @@
+{
+  "pattern_bytes": 150,
+  "sounds": [
+    {
+      "name": "key_press",
+      "source": "keyPress.ogg",
+      "repeat": 1,
+      "repeat_gap_qms": 0,
+      "pulses": 1,
+      "actual_seconds": 0.04983,
+      "steps": [
+        {
+          "hz": 1024,
+          "actual_hz": 1023.392,
+          "qms": 200,
+          "period": 398,
+          "count": 51,
+          "actual_ms": 49.834
+        }
+      ],
+      "recording_seconds": 0.3773,
+      "measured_pulses_seconds": [
+        [
+          0.1519,
+          0.2056
+        ]
+      ]
+    },
+    {
+      "name": "take_key",
+      "source": "takeKey.ogg",
+      "repeat": 1,
+      "repeat_gap_qms": 0,
+      "pulses": 4,
+      "actual_seconds": 0.34946,
+      "steps": [
+        {
+          "hz": 2048,
+          "actual_hz": 2049.18,
+          "qms": 200,
+          "period": 184,
+          "count": 102,
+          "actual_ms": 49.776
+        },
+        {
+          "hz": 0,
+          "actual_hz": 0,
+          "qms": 200,
+          "period": 0,
+          "count": 200,
+          "actual_ms": 50.0
+        },
+        {
+          "hz": 4096,
+          "actual_hz": 4107.981,
+          "qms": 200,
+          "period": 77,
+          "count": 205,
+          "actual_ms": 49.903
+        },
+        {
+          "hz": 0,
+          "actual_hz": 0,
+          "qms": 200,
+          "period": 0,
+          "count": 200,
+          "actual_ms": 50.0
+        },
+        {
+          "hz": 4096,
+          "actual_hz": 4107.981,
+          "qms": 200,
+          "period": 77,
+          "count": 205,
+          "actual_ms": 49.903
+        },
+        {
+          "hz": 0,
+          "actual_hz": 0,
+          "qms": 200,
+          "period": 0,
+          "count": 200,
+          "actual_ms": 50.0
+        },
+        {
+          "hz": 4096,
+          "actual_hz": 4107.981,
+          "qms": 200,
+          "period": 77,
+          "count": 205,
+          "actual_ms": 49.903
+        }
+      ],
+      "recording_seconds": 0.5363,
+      "measured_pulses_seconds": [
+        [
+          0.035,
+          0.0864
+        ],
+        [
+          0.1375,
+          0.191
+        ],
+        [
+          0.2318,
+          0.2851
+        ],
+        [
+          0.3326,
+          0.3863
+        ]
+      ]
+    },
+    {
+      "name": "take_sword",
+      "source": "takeSword.ogg",
+      "repeat": 1,
+      "repeat_gap_qms": 0,
+      "pulses": 6,
+      "actual_seconds": 0.51125,
+      "steps": [
+        {
+          "hz": 2048,
+          "actual_hz": 2049.18,
+          "qms": 200,
+          "period": 184,
+          "count": 102,
+          "actual_ms": 49.776
+        },
+        {
+          "hz": 0,
+          "actual_hz": 0,
+          "qms": 120,
+          "period": 0,
+          "count": 120,
+          "actual_ms": 30.0
+        },
+        {
+          "hz": 4096,
+          "actual_hz": 4107.981,
+          "qms": 200,
+          "period": 77,
+          "count": 205,
+          "actual_ms": 49.903
+        },
+        {
+          "hz": 0,
+          "actual_hz": 0,
+          "qms": 140,
+          "period": 0,
+          "count": 140,
+          "actual_ms": 35.0
+        },
+        {
+          "hz": 4096,
+          "actual_hz": 4107.981,
+          "qms": 200,
+          "period": 77,
+          "count": 205,
+          "actual_ms": 49.903
+        },
+        {
+          "hz": 0,
+          "actual_hz": 0,
+          "qms": 192,
+          "period": 0,
+          "count": 192,
+          "actual_ms": 48.0
+        },
+        {
+          "hz": 4096,
+          "actual_hz": 4107.981,
+          "qms": 200,
+          "period": 77,
+          "count": 205,
+          "actual_ms": 49.903
+        },
+        {
+          "hz": 0,
+          "actual_hz": 0,
+          "qms": 188,
+          "period": 0,
+          "count": 188,
+          "actual_ms": 47.0
+        },
+        {
+          "hz": 4096,
+          "actual_hz": 4107.981,
+          "qms": 200,
+          "period": 77,
+          "count": 205,
+          "actual_ms": 49.903
+        },
+        {
+          "hz": 0,
+          "actual_hz": 0,
+          "qms": 208,
+          "period": 0,
+          "count": 208,
+          "actual_ms": 52.0
+        },
+        {
+          "hz": 4096,
+          "actual_hz": 4107.981,
+          "qms": 200,
+          "period": 77,
+          "count": 205,
+          "actual_ms": 49.903
+        }
+      ],
+      "recording_seconds": 0.6564,
+      "measured_pulses_seconds": [
+        [
+          0.0433,
+          0.0942
+        ],
+        [
+          0.1235,
+          0.1752
+        ],
+        [
+          0.208,
+          0.2598
+        ],
+        [
+          0.306,
+          0.3575
+        ],
+        [
+          0.4032,
+          0.455
+        ],
+        [
+          0.5049,
+          0.5565
+        ]
+      ]
+    },
+    {
+      "name": "death",
+      "source": "dead.ogg",
+      "repeat": 8,
+      "repeat_gap_qms": 875,
+      "pulses": 24,
+      "actual_seconds": 2.78075,
+      "steps": [
+        {
+          "hz": 2048,
+          "actual_hz": 2049.18,
+          "qms": 125,
+          "period": 184,
+          "count": 64,
+          "actual_ms": 31.232
+        },
+        {
+          "hz": 0,
+          "actual_hz": 0,
+          "qms": 125,
+          "period": 0,
+          "count": 125,
+          "actual_ms": 31.25
+        },
+        {
+          "hz": 2048,
+          "actual_hz": 2049.18,
+          "qms": 125,
+          "period": 184,
+          "count": 64,
+          "actual_ms": 31.232
+        },
+        {
+          "hz": 0,
+          "actual_hz": 0,
+          "qms": 125,
+          "period": 0,
+          "count": 125,
+          "actual_ms": 31.25
+        },
+        {
+          "hz": 2048,
+          "actual_hz": 2049.18,
+          "qms": 125,
+          "period": 184,
+          "count": 64,
+          "actual_ms": 31.232
+        }
+      ],
+      "recording_seconds": 2.9795,
+      "measured_pulses_seconds": [
+        [
+          0.0734,
+          0.1075
+        ],
+        [
+          0.1359,
+          0.17
+        ],
+        [
+          0.1985,
+          0.2327
+        ],
+        [
+          0.4485,
+          0.4827
+        ],
+        [
+          0.5114,
+          0.5455
+        ],
+        [
+          0.5736,
+          0.6079
+        ],
+        [
+          0.8235,
+          0.8579
+        ],
+        [
+          0.8863,
+          0.9204
+        ],
+        [
+          0.9485,
+          0.9827
+        ],
+        [
+          1.1983,
+          1.2327
+        ],
+        [
+          1.2612,
+          1.2952
+        ],
+        [
+          1.3236,
+          1.3579
+        ],
+        [
+          1.5735,
+          1.6078
+        ],
+        [
+          1.6362,
+          1.6702
+        ],
+        [
+          1.6988,
+          1.7328
+        ],
+        [
+          1.9487,
+          1.9828
+        ],
+        [
+          2.0112,
+          2.045
+        ],
+        [
+          2.0746,
+          2.1077
+        ],
+        [
+          2.3235,
+          2.3574
+        ],
+        [
+          2.3862,
+          2.42
+        ],
+        [
+          2.4482,
+          2.4825
+        ],
+        [
+          2.698,
+          2.7325
+        ],
+        [
+          2.7608,
+          2.7954
+        ],
+        [
+          2.8239,
+          2.858
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "viewport": [
+    256,
+    192
+  ],
+  "screen_bytes": 6912,
+  "background_attribute": "0x78: bright white paper, black ink",
+  "unique_tiles": 720,
+  "background_cell_bytes": 6144,
+  "background_source": "assets/editable/background.png",
+  "background_black_fraction": 0.2378
+}

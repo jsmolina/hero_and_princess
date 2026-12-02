@@ -1,0 +1,528 @@
+{
+  "poses": 104,
+  "transparent_holes": 0,
+  "changed_masks": 55,
+  "added_paper_pixels": 415,
+  "records": [
+    {
+      "id": "hero.faces.face1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "hero.faces.face2",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "hero.faces.face3",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "hero.faces.gameA",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "hero.swordPositions.pos17",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "hero.swordPositions.pos18",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "hero.swordPositions.pos19",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "hero.swordPositions.pos20",
+      "transparent_holes": 0,
+      "added_paper_pixels": 1
+    },
+    {
+      "id": "hero.swordPositions.pos21",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "hero.swordPositions.pos22",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "hero.swordPositions.pos23",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "hero.swordPositions.pos24",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "hero.swordPositions.pos24_2",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "hero.swordPositions.pos25",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "hero.swordPositions.pos25_2",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "hero.swordPositions.pos26",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "hero.swordPositions.pos26_2",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "hero.positions.pos1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 4
+    },
+    {
+      "id": "hero.positions.pos2",
+      "transparent_holes": 0,
+      "added_paper_pixels": 4
+    },
+    {
+      "id": "hero.positions.pos3",
+      "transparent_holes": 0,
+      "added_paper_pixels": 1
+    },
+    {
+      "id": "hero.positions.pos4",
+      "transparent_holes": 0,
+      "added_paper_pixels": 8
+    },
+    {
+      "id": "hero.positions.pos5",
+      "transparent_holes": 0,
+      "added_paper_pixels": 4
+    },
+    {
+      "id": "hero.positions.pos5_1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 4
+    },
+    {
+      "id": "hero.positions.pos6",
+      "transparent_holes": 0,
+      "added_paper_pixels": 6
+    },
+    {
+      "id": "hero.positions.pos7",
+      "transparent_holes": 0,
+      "added_paper_pixels": 36
+    },
+    {
+      "id": "hero.positions.pos8",
+      "transparent_holes": 0,
+      "added_paper_pixels": 3
+    },
+    {
+      "id": "hero.positions.pos8_1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 3
+    },
+    {
+      "id": "hero.positions.pos9",
+      "transparent_holes": 0,
+      "added_paper_pixels": 12
+    },
+    {
+      "id": "hero.positions.pos10",
+      "transparent_holes": 0,
+      "added_paper_pixels": 13
+    },
+    {
+      "id": "hero.positions.pos11",
+      "transparent_holes": 0,
+      "added_paper_pixels": 18
+    },
+    {
+      "id": "hero.positions.pos12",
+      "transparent_holes": 0,
+      "added_paper_pixels": 1
+    },
+    {
+      "id": "hero.positions.pos12_1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 1
+    },
+    {
+      "id": "hero.positions.pos13",
+      "transparent_holes": 0,
+      "added_paper_pixels": 6
+    },
+    {
+      "id": "hero.positions.pos13_1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 6
+    },
+    {
+      "id": "hero.positions.pos14",
+      "transparent_holes": 0,
+      "added_paper_pixels": 9
+    },
+    {
+      "id": "hero.positions.pos14_1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 9
+    },
+    {
+      "id": "hero.positions.pos15",
+      "transparent_holes": 0,
+      "added_paper_pixels": 17
+    },
+    {
+      "id": "hero.positions.pos15_1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 17
+    },
+    {
+      "id": "hero.positions.pos16",
+      "transparent_holes": 0,
+      "added_paper_pixels": 8
+    },
+    {
+      "id": "hero.positions.pos16_1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 8
+    },
+    {
+      "id": "hero.positions.pos17",
+      "transparent_holes": 0,
+      "added_paper_pixels": 18
+    },
+    {
+      "id": "hero.positions.pos18",
+      "transparent_holes": 0,
+      "added_paper_pixels": 5
+    },
+    {
+      "id": "hero.positions.pos19",
+      "transparent_holes": 0,
+      "added_paper_pixels": 11
+    },
+    {
+      "id": "hero.positions.pos20",
+      "transparent_holes": 0,
+      "added_paper_pixels": 9
+    },
+    {
+      "id": "hero.positions.pos21",
+      "transparent_holes": 0,
+      "added_paper_pixels": 16
+    },
+    {
+      "id": "hero.positions.pos22",
+      "transparent_holes": 0,
+      "added_paper_pixels": 11
+    },
+    {
+      "id": "hero.positions.pos23",
+      "transparent_holes": 0,
+      "added_paper_pixels": 4
+    },
+    {
+      "id": "hero.positions.pos24",
+      "transparent_holes": 0,
+      "added_paper_pixels": 8
+    },
+    {
+      "id": "hero.positions.pos25",
+      "transparent_holes": 0,
+      "added_paper_pixels": 9
+    },
+    {
+      "id": "hero.positions.pos26",
+      "transparent_holes": 0,
+      "added_paper_pixels": 2
+    },
+    {
+      "id": "hero.positions.pos27",
+      "transparent_holes": 0,
+      "added_paper_pixels": 23
+    },
+    {
+      "id": "enemies.bird.pos1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 4
+    },
+    {
+      "id": "enemies.bird.pos2",
+      "transparent_holes": 0,
+      "added_paper_pixels": 5
+    },
+    {
+      "id": "enemies.bird.pos3",
+      "transparent_holes": 0,
+      "added_paper_pixels": 7
+    },
+    {
+      "id": "enemies.bird.pos4",
+      "transparent_holes": 0,
+      "added_paper_pixels": 3
+    },
+    {
+      "id": "enemies.bird.pos5",
+      "transparent_holes": 0,
+      "added_paper_pixels": 10
+    },
+    {
+      "id": "enemies.monkey.left",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.monkey.middle",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.monkey.right",
+      "transparent_holes": 0,
+      "added_paper_pixels": 2
+    },
+    {
+      "id": "enemies.monkeyArm.leftTake",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.monkeyArm.leftDrop",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.monkeyArm.leftPunch",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.monkeyArm.middlePunch",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.monkeyArm.middleDrop",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.monkeyArm.middleTake",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.monkeyArm.rightPunch",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.monkeyArm.rightAngry",
+      "transparent_holes": 0,
+      "added_paper_pixels": 6
+    },
+    {
+      "id": "enemies.monkeyArm.rightTake",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.ball.hBtopScreenFallsMiddle1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 2
+    },
+    {
+      "id": "enemies.ball.hBtopScreenFallsMiddle2",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.ball.hBdownScreenTop",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.ball.hBdownScreenMiddle",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.ball.hBdownScreenCloseToKey",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.ball.hBtopScreenFallsLeft",
+      "transparent_holes": 0,
+      "added_paper_pixels": 2
+    },
+    {
+      "id": "enemies.ball.hBtopScreenFallsLeftFloor",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.ball.hBtopScreenOverSkull",
+      "transparent_holes": 0,
+      "added_paper_pixels": 2
+    },
+    {
+      "id": "enemies.ball.hTtopScreenRight3",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.ball.hTtopScreenRight2",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.ball.hTtopScreenRight1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.ball.hTtopScreenRight0",
+      "transparent_holes": 0,
+      "added_paper_pixels": 2
+    },
+    {
+      "id": "enemies.ball.hTtopScreenFallsMiddle1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 2
+    },
+    {
+      "id": "enemies.ball.hTtopScreenFallsMiddle2",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.ball.hTtopScreenLeft1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.ball.hTtopScreenLeft2",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "enemies.ball.hTtopScreenFallsLeft",
+      "transparent_holes": 0,
+      "added_paper_pixels": 2
+    },
+    {
+      "id": "enemies.ball.hTtopScreenOverSkull",
+      "transparent_holes": 0,
+      "added_paper_pixels": 2
+    },
+    {
+      "id": "statics.snake",
+      "transparent_holes": 0,
+      "added_paper_pixels": 2
+    },
+    {
+      "id": "statics.dog",
+      "transparent_holes": 0,
+      "added_paper_pixels": 6
+    },
+    {
+      "id": "statics.platform",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "statics.platform2.pos1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "statics.platform2.pos2",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "statics.friend",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "statics.friendPlatform.pos1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "statics.friendPlatform.pos2",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "statics.objects.key",
+      "transparent_holes": 0,
+      "added_paper_pixels": 2
+    },
+    {
+      "id": "statics.objects.sword",
+      "transparent_holes": 0,
+      "added_paper_pixels": 3
+    },
+    {
+      "id": "statics.objects.keyOnLock",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "statics.skull",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "princess.positions.pos1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 20
+    },
+    {
+      "id": "princess.positions.pos2",
+      "transparent_holes": 0,
+      "added_paper_pixels": 16
+    },
+    {
+      "id": "princess.locks.lock1",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "princess.locks.lock2",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "princess.locks.lock3",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    },
+    {
+      "id": "princess.locks.lock4",
+      "transparent_holes": 0,
+      "added_paper_pixels": 0
+    }
+  ]
+}

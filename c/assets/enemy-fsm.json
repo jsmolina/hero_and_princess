@@ -1,0 +1,191 @@
+{
+  "patrol": {
+    "left": {
+      "position": "left",
+      "arm": "leftDrop",
+      "drop": false,
+      "noAction": [
+        "middleTakeDrop1",
+        "leftTakeDrop1"
+      ]
+    },
+    "right": {
+      "position": "right",
+      "arm": "",
+      "drop": false,
+      "noAction": [
+        "right",
+        "middleTakeDrop1",
+        "middleTakeDrop1",
+        "middleTakeDrop1",
+        "rightAngry"
+      ]
+    },
+    "middle": {
+      "position": "middle",
+      "arm": "middleDrop",
+      "drop": false,
+      "noAction": [
+        "right",
+        "left",
+        "middle",
+        "middleTakeDrop1",
+        "middleTakeDrop1",
+        "middleTakeDrop1",
+        "middleTakeDrop1",
+        "middleTakeDrop1",
+        "middleTakeDrop1",
+        "middleTakeDrop1",
+        "middleTakeDrop1",
+        "middleTakeDrop1"
+      ]
+    },
+    "leftTakeDrop1": {
+      "position": "left",
+      "arm": "leftTake",
+      "drop": false,
+      "noAction": [
+        "leftTakeDrop2"
+      ]
+    },
+    "leftTakeDrop2": {
+      "position": "left",
+      "arm": "leftDrop",
+      "drop": true,
+      "noAction": [
+        "left",
+        "middleTakeDrop1",
+        "middleTakeDrop1",
+        "middle"
+      ]
+    },
+    "middleTakeDrop1": {
+      "position": "middle",
+      "arm": "middleTake",
+      "drop": false,
+      "noAction": [
+        "middleTakeDrop2"
+      ]
+    },
+    "middleTakeDrop2": {
+      "position": "middle",
+      "arm": "middleDrop",
+      "drop": true,
+      "noAction": [
+        "right",
+        "left"
+      ]
+    },
+    "rightAngry": {
+      "position": "right",
+      "arm": "rightAngry",
+      "drop": false,
+      "noAction": [
+        "middle"
+      ]
+    }
+  },
+  "fight": {
+    "left": {
+      "position": "left",
+      "arm": "leftDrop",
+      "drop": false,
+      "noAction": [
+        "left",
+        "leftPunch1"
+      ],
+      "hits": "middle"
+    },
+    "leftPunch1": {
+      "position": "left",
+      "arm": "leftTake",
+      "drop": false,
+      "noAction": [
+        "leftPunch2",
+        "leftPunch2"
+      ],
+      "hits": "middle"
+    },
+    "leftPunch2": {
+      "position": "left",
+      "arm": "leftPunch",
+      "drop": false,
+      "noAction": [
+        "left",
+        "left"
+      ],
+      "hits": "middle"
+    },
+    "middle": {
+      "position": "middle",
+      "arm": "middleDrop",
+      "drop": false,
+      "noAction": [
+        "middle",
+        "middlePunch1"
+      ],
+      "hits": "right"
+    },
+    "middlePunch1": {
+      "position": "middle",
+      "arm": "middleTake",
+      "drop": false,
+      "noAction": [
+        "middlePunch2",
+        "middlePunch2"
+      ],
+      "hits": "right"
+    },
+    "middlePunch2": {
+      "position": "middle",
+      "arm": "middlePunch",
+      "drop": false,
+      "noAction": [
+        "left",
+        "left"
+      ],
+      "hits": "right"
+    },
+    "right": {
+      "position": "right",
+      "arm": "",
+      "drop": false,
+      "noAction": [
+        "right",
+        "rightAngry",
+        "rightPunch1"
+      ],
+      "hits": "killed"
+    },
+    "rightPunch1": {
+      "position": "right",
+      "arm": "rightTake",
+      "drop": false,
+      "noAction": [
+        "rightPunch2",
+        "rightPunch2"
+      ],
+      "hits": "killed"
+    },
+    "rightPunch2": {
+      "position": "right",
+      "arm": "rightPunch",
+      "drop": false,
+      "noAction": [
+        "middle",
+        "middle"
+      ],
+      "hits": "killed"
+    },
+    "rightAngry": {
+      "position": "right",
+      "arm": "rightAngry",
+      "drop": false,
+      "noAction": [
+        "right",
+        "right"
+      ]
+    }
+  },
+  "hits": 9
+}

@@ -1,0 +1,4335 @@
+{
+  "pose_count": 104,
+  "sealed_masks": 104,
+  "groups": {
+    "status": 4,
+    "sword": 13,
+    "hero": 34,
+    "bird": 5,
+    "monkey": 3,
+    "monkey_arms": 9,
+    "balls": 18,
+    "statics": 12,
+    "princess": 2,
+    "locks": 4
+  },
+  "clipped": [],
+  "coincident_poses": [
+    [
+      "hero.positions.pos5",
+      "hero.positions.pos5_1"
+    ],
+    [
+      "hero.positions.pos8",
+      "hero.positions.pos8_1"
+    ],
+    [
+      "hero.positions.pos12",
+      "hero.positions.pos12_1"
+    ],
+    [
+      "hero.positions.pos13",
+      "hero.positions.pos13_1"
+    ],
+    [
+      "hero.positions.pos14",
+      "hero.positions.pos14_1"
+    ],
+    [
+      "hero.positions.pos15",
+      "hero.positions.pos15_1"
+    ],
+    [
+      "hero.positions.pos16",
+      "hero.positions.pos16_1"
+    ],
+    [
+      "enemies.ball.hBtopScreenFallsMiddle1",
+      "enemies.ball.hTtopScreenFallsMiddle1"
+    ],
+    [
+      "enemies.ball.hBtopScreenFallsMiddle2",
+      "enemies.ball.hTtopScreenFallsMiddle2"
+    ],
+    [
+      "enemies.ball.hBtopScreenFallsLeft",
+      "enemies.ball.hTtopScreenFallsLeft"
+    ],
+    [
+      "enemies.ball.hBtopScreenFallsLeftFloor",
+      "enemies.ball.hTtopScreenLeft2"
+    ],
+    [
+      "enemies.ball.hBtopScreenOverSkull",
+      "enemies.ball.hTtopScreenOverSkull"
+    ]
+  ],
+  "poses": [
+    {
+      "id": "hero.faces.face1",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 140,
+      "y": 60,
+      "frame": 36,
+      "visible": true,
+      "actions": {},
+      "pixel_icon": {
+        "name": "heart",
+        "x": 34,
+        "y": 3
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/status/face1.png",
+        "x": 34,
+        "y": 3,
+        "size": [
+          8,
+          8
+        ]
+      },
+      "group": "status",
+      "ink_bounds": [
+        35,
+        4,
+        40,
+        9
+      ]
+    },
+    {
+      "id": "hero.faces.face2",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 180,
+      "y": 60,
+      "frame": 36,
+      "visible": true,
+      "actions": {},
+      "pixel_icon": {
+        "name": "heart",
+        "x": 42,
+        "y": 3
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/status/face1.png",
+        "x": 42,
+        "y": 3,
+        "size": [
+          8,
+          8
+        ]
+      },
+      "group": "status",
+      "ink_bounds": [
+        43,
+        4,
+        48,
+        9
+      ]
+    },
+    {
+      "id": "hero.faces.face3",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 220,
+      "y": 60,
+      "frame": 36,
+      "visible": true,
+      "actions": {},
+      "pixel_icon": {
+        "name": "heart",
+        "x": 50,
+        "y": 3
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/status/face1.png",
+        "x": 50,
+        "y": 3,
+        "size": [
+          8,
+          8
+        ]
+      },
+      "group": "status",
+      "ink_bounds": [
+        51,
+        4,
+        56,
+        9
+      ]
+    },
+    {
+      "id": "hero.faces.gameA",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "others",
+      "scale": 0.4,
+      "rotate": 0,
+      "x": 60,
+      "y": 80,
+      "frame": 44,
+      "visible": true,
+      "actions": {},
+      "pixel_label": {
+        "text": "GAME A",
+        "x": 3,
+        "y": 3
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/status/gameA.png",
+        "x": 3,
+        "y": 3,
+        "size": [
+          32,
+          8
+        ]
+      },
+      "group": "status",
+      "ink_bounds": [
+        3,
+        3,
+        28,
+        10
+      ]
+    },
+    {
+      "id": "hero.swordPositions.pos17",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 483,
+      "y": 298,
+      "frame": 23,
+      "actions": {
+        "left": "pos19",
+        "jump": "pos18"
+      },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        471.375,
+        280.0
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/sword/pos17.png",
+        "x": 193,
+        "y": 69,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "sword",
+      "ink_bounds": [
+        194,
+        70,
+        204,
+        80
+      ]
+    },
+    {
+      "id": "hero.swordPositions.pos18",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 465,
+      "y": 210,
+      "frame": 23,
+      "actions": {
+        "noAction": "pos17",
+        "left": "pos19"
+      },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        453.375,
+        192.0
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/sword/pos17.png",
+        "x": 185,
+        "y": 45,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "sword",
+      "ink_bounds": [
+        186,
+        46,
+        196,
+        56
+      ]
+    },
+    {
+      "id": "hero.swordPositions.pos19",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 392,
+      "y": 296,
+      "frame": 23,
+      "actions": {
+        "left": "pos21",
+        "jump": "pos20"
+      },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        380.375,
+        278.0
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/sword/pos17.png",
+        "x": 154,
+        "y": 69,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "sword",
+      "ink_bounds": [
+        155,
+        70,
+        165,
+        80
+      ]
+    },
+    {
+      "id": "hero.swordPositions.pos20",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 355,
+      "y": 232,
+      "frame": 24,
+      "actions": {
+        "noAction": "pos19",
+        "left": "pos20"
+      },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        355.125,
+        195.0
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/sword/pos20.png",
+        "x": 138,
+        "y": 52,
+        "size": [
+          16,
+          8
+        ]
+      },
+      "group": "sword",
+      "ink_bounds": [
+        139,
+        53,
+        152,
+        59
+      ]
+    },
+    {
+      "id": "hero.swordPositions.pos21",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 385,
+      "y": 284,
+      "frame": 25,
+      "actions": {
+        "left": "pos22"
+      },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        354.375,
+        259.25
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/sword/pos21.png",
+        "x": 148,
+        "y": 65,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "sword",
+      "ink_bounds": [
+        149,
+        66,
+        158,
+        75
+      ]
+    },
+    {
+      "id": "hero.swordPositions.pos22",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 248,
+      "y": 286,
+      "frame": 28,
+      "actions": {
+        "left": "pos23"
+      },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        217.125,
+        258.75
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/sword/pos22.png",
+        "x": 89,
+        "y": 65,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "sword",
+      "ink_bounds": [
+        90,
+        66,
+        101,
+        75
+      ]
+    },
+    {
+      "id": "hero.swordPositions.pos23",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 78,
+      "y": 265,
+      "frame": 26,
+      "actions": {
+        "up": "pos24"
+      },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        55.875,
+        241.75
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/sword/pos23.png",
+        "x": 18,
+        "y": 59,
+        "size": [
+          8,
+          16
+        ]
+      },
+      "group": "sword",
+      "ink_bounds": [
+        20,
+        60,
+        25,
+        70
+      ]
+    },
+    {
+      "id": "hero.swordPositions.pos24",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 80,
+      "y": 130,
+      "frame": 27,
+      "actions": {
+        "right": "pos25",
+        "down": "pos23",
+        "jump": "pos24_2"
+      },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        50.375,
+        107.5
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/sword/pos24.png",
+        "x": 19,
+        "y": 19,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "sword",
+      "ink_bounds": [
+        20,
+        20,
+        28,
+        32
+      ]
+    },
+    {
+      "id": "hero.swordPositions.pos24_2",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 95,
+      "y": 170,
+      "frame": 28,
+      "actions": {
+        "right": "pos25",
+        "down": "pos23",
+        "jump": "pos24"
+      },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        64.125,
+        142.75
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/sword/pos22.png",
+        "x": 24,
+        "y": 32,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "sword",
+      "ink_bounds": [
+        25,
+        33,
+        36,
+        42
+      ]
+    },
+    {
+      "id": "hero.swordPositions.pos25",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 220,
+      "y": 115,
+      "frame": 30,
+      "actions": {
+        "right": "pos26",
+        "left": "pos24",
+        "jump": "pos25_2"
+      },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        196.125,
+        93.5
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/sword/pos25.png",
+        "x": 80,
+        "y": 17,
+        "size": [
+          8,
+          16
+        ]
+      },
+      "group": "sword",
+      "ink_bounds": [
+        81,
+        18,
+        87,
+        29
+      ]
+    },
+    {
+      "id": "hero.swordPositions.pos25_2",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 243,
+      "y": 159,
+      "frame": 29,
+      "actions": {
+        "right": "pos26",
+        "left": "pos24",
+        "jump": "pos25"
+      },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        220.875,
+        131.75
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/sword/pos25_2.png",
+        "x": 88,
+        "y": 29,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "sword",
+      "ink_bounds": [
+        89,
+        30,
+        99,
+        40
+      ]
+    },
+    {
+      "id": "hero.swordPositions.pos26",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 380,
+      "y": 78,
+      "frame": 32,
+      "actions": {
+        "right": "pos27",
+        "left": "pos25",
+        "jump": "pos26_2"
+      },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        355.875,
+        58.0
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/sword/pos26.png",
+        "x": 149,
+        "y": 7,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "sword",
+      "ink_bounds": [
+        150,
+        8,
+        157,
+        19
+      ]
+    },
+    {
+      "id": "hero.swordPositions.pos26_2",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 400,
+      "y": 120,
+      "frame": 31,
+      "actions": {
+        "right": "pos27",
+        "left": "pos25",
+        "jump": "pos26"
+      },
+      "render_scale": [
+        0.9,
+        1.36
+      ],
+      "render_anchor": [
+        368.875,
+        93.5
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/sword/pos26_2.png",
+        "x": 154,
+        "y": 18,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "sword",
+      "ink_bounds": [
+        155,
+        19,
+        166,
+        29
+      ]
+    },
+    {
+      "id": "hero.positions.pos1",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 60,
+      "y": 620,
+      "frame": 0,
+      "actions": {
+        "right": "pos2"
+      },
+      "eyes": [
+        [
+          99,
+          170
+        ],
+        [
+          132,
+          180
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos1.png",
+        "x": 8,
+        "y": 163,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        9,
+        164,
+        39,
+        190
+      ]
+    },
+    {
+      "id": "hero.positions.pos2",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 120,
+      "y": 620,
+      "frame": 1,
+      "actions": {
+        "jump": "pos3",
+        "left": "pos1",
+        "right": "take:key"
+      },
+      "eyes": [
+        [
+          156,
+          232
+        ],
+        [
+          184,
+          233
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos2.png",
+        "x": 34,
+        "y": 168,
+        "size": [
+          32,
+          24
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        35,
+        169,
+        61,
+        190
+      ]
+    },
+    {
+      "id": "hero.positions.pos3",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 80,
+      "y": 490,
+      "frame": 2,
+      "actions": {
+        "right": "pos4",
+        "noAction": "pos2"
+      },
+      "eyes": [
+        [
+          124,
+          194
+        ],
+        [
+          170,
+          196
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos3.png",
+        "x": 16,
+        "y": 126,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        17,
+        127,
+        40,
+        153
+      ]
+    },
+    {
+      "id": "hero.positions.pos4",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 130,
+      "y": 490,
+      "frame": 3,
+      "actions": {
+        "jump": "pos5",
+        "left": "pos3"
+      },
+      "eyes": [
+        [
+          106,
+          229
+        ],
+        [
+          144,
+          222
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos4.png",
+        "x": 38,
+        "y": 129,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        39,
+        130,
+        67,
+        153
+      ]
+    },
+    {
+      "id": "hero.positions.pos5",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 110,
+      "y": 410,
+      "frame": 4,
+      "actions": {
+        "right": "pos6",
+        "noAction": "pos4"
+      },
+      "eyes": [
+        [
+          176,
+          184
+        ],
+        [
+          198,
+          196
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos5.png",
+        "x": 30,
+        "y": 100,
+        "size": [
+          40,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        30,
+        101,
+        62,
+        130
+      ]
+    },
+    {
+      "id": "hero.positions.pos5_1",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 110,
+      "y": 410,
+      "frame": 4,
+      "actions": {
+        "right": "pos6",
+        "noAction": "pos4"
+      },
+      "eyes": [
+        [
+          176,
+          184
+        ],
+        [
+          198,
+          196
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos5.png",
+        "x": 30,
+        "y": 100,
+        "size": [
+          40,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        30,
+        101,
+        62,
+        130
+      ]
+    },
+    {
+      "id": "hero.positions.pos6",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 210,
+      "y": 450,
+      "frame": 5,
+      "actions": {
+        "jump": "pos8",
+        "left": "pos5_1"
+      },
+      "eyes": [
+        [
+          164,
+          188
+        ],
+        [
+          180,
+          193
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos6.png",
+        "x": 72,
+        "y": 113,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        73,
+        114,
+        99,
+        142
+      ]
+    },
+    {
+      "id": "hero.positions.pos7",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 275,
+      "y": 590,
+      "frame": 6,
+      "actions": {
+        "death": true
+      },
+      "eyes": [
+        [
+          108,
+          252
+        ],
+        [
+          156,
+          249
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos7.png",
+        "x": 99,
+        "y": 154,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        100,
+        155,
+        126,
+        181
+      ]
+    },
+    {
+      "id": "hero.positions.pos8",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 265,
+      "y": 350,
+      "frame": 7,
+      "actions": {
+        "right": "pos9",
+        "noAction": "pos9"
+      },
+      "eyes": [
+        [
+          170,
+          234
+        ],
+        [
+          184,
+          246
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos8.png",
+        "x": 95,
+        "y": 91,
+        "size": [
+          32,
+          24
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        96,
+        92,
+        122,
+        113
+      ]
+    },
+    {
+      "id": "hero.positions.pos8_1",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 265,
+      "y": 350,
+      "frame": 7,
+      "actions": {
+        "noAction": "pos6"
+      },
+      "eyes": [
+        [
+          170,
+          234
+        ],
+        [
+          184,
+          246
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos8.png",
+        "x": 95,
+        "y": 91,
+        "size": [
+          32,
+          24
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        96,
+        92,
+        122,
+        113
+      ]
+    },
+    {
+      "id": "hero.positions.pos9",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 300,
+      "y": 440,
+      "frame": 8,
+      "actions": {
+        "right": "pos10",
+        "left": "pos7",
+        "jump": "pos8_1"
+      },
+      "eyes": [
+        [
+          66,
+          230
+        ],
+        [
+          102,
+          227
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos9.png",
+        "x": 112,
+        "y": 114,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        113,
+        115,
+        137,
+        139
+      ]
+    },
+    {
+      "id": "hero.positions.pos10",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 360,
+      "y": 435,
+      "frame": 9,
+      "actions": {
+        "right": "pos11",
+        "jump": "pos12",
+        "left": "pos9"
+      },
+      "eyes": [
+        [
+          164,
+          230
+        ],
+        [
+          179,
+          239
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos10.png",
+        "x": 136,
+        "y": 112,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        137,
+        113,
+        162,
+        137
+      ]
+    },
+    {
+      "id": "hero.positions.pos11",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 390,
+      "y": 560,
+      "frame": 10,
+      "actions": {
+        "death": true
+      },
+      "eyes": [
+        [
+          152,
+          246
+        ],
+        [
+          194,
+          246
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos11.png",
+        "x": 150,
+        "y": 150,
+        "size": [
+          40,
+          24
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        151,
+        151,
+        183,
+        173
+      ]
+    },
+    {
+      "id": "hero.positions.pos12",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 430,
+      "y": 370,
+      "frame": 11,
+      "actions": {
+        "noAction": "pos13"
+      },
+      "eyes": [
+        [
+          179,
+          262
+        ],
+        [
+          193,
+          270
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos12.png",
+        "x": 166,
+        "y": 99,
+        "size": [
+          32,
+          24
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        167,
+        100,
+        195,
+        119
+      ]
+    },
+    {
+      "id": "hero.positions.pos12_1",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 430,
+      "y": 370,
+      "frame": 11,
+      "actions": {
+        "noAction": "pos10"
+      },
+      "eyes": [
+        [
+          179,
+          262
+        ],
+        [
+          193,
+          270
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos12.png",
+        "x": 166,
+        "y": 99,
+        "size": [
+          32,
+          24
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        167,
+        100,
+        195,
+        119
+      ]
+    },
+    {
+      "id": "hero.positions.pos13",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 430,
+      "y": 460,
+      "frame": 12,
+      "actions": {
+        "noAction": "pos14"
+      },
+      "eyes": [
+        [
+          200,
+          195
+        ],
+        [
+          228,
+          203
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos13.png",
+        "x": 167,
+        "y": 118,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        168,
+        119,
+        196,
+        144
+      ]
+    },
+    {
+      "id": "hero.positions.pos13_1",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 430,
+      "y": 460,
+      "frame": 12,
+      "actions": {
+        "noAction": "pos12_1"
+      },
+      "eyes": [
+        [
+          200,
+          195
+        ],
+        [
+          228,
+          203
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos13.png",
+        "x": 167,
+        "y": 118,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        168,
+        119,
+        196,
+        144
+      ]
+    },
+    {
+      "id": "hero.positions.pos14",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 470,
+      "y": 520,
+      "frame": 13,
+      "actions": {
+        "noAction": "pos15"
+      },
+      "eyes": [
+        [
+          69,
+          188
+        ],
+        [
+          92,
+          185
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos14.png",
+        "x": 183,
+        "y": 132,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        184,
+        133,
+        208,
+        161
+      ]
+    },
+    {
+      "id": "hero.positions.pos14_1",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 470,
+      "y": 520,
+      "frame": 13,
+      "actions": {
+        "noAction": "pos13_1"
+      },
+      "eyes": [
+        [
+          69,
+          188
+        ],
+        [
+          92,
+          185
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos14.png",
+        "x": 183,
+        "y": 132,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        184,
+        133,
+        208,
+        161
+      ]
+    },
+    {
+      "id": "hero.positions.pos15",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 490,
+      "y": 430,
+      "frame": 14,
+      "actions": {
+        "noAction": "pos16"
+      },
+      "eyes": [
+        [
+          142,
+          224
+        ],
+        [
+          164,
+          229
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos15.png",
+        "x": 191,
+        "y": 116,
+        "size": [
+          40,
+          24
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        192,
+        117,
+        225,
+        136
+      ]
+    },
+    {
+      "id": "hero.positions.pos15_1",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 490,
+      "y": 430,
+      "frame": 14,
+      "actions": {
+        "noAction": "pos14_1"
+      },
+      "eyes": [
+        [
+          142,
+          224
+        ],
+        [
+          164,
+          229
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos15.png",
+        "x": 191,
+        "y": 116,
+        "size": [
+          40,
+          24
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        192,
+        117,
+        225,
+        136
+      ]
+    },
+    {
+      "id": "hero.positions.pos16",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 510,
+      "y": 360,
+      "frame": 15,
+      "actions": {
+        "noAction": "pos17",
+        "right": "take:sword"
+      },
+      "eyes": [
+        [
+          172,
+          184
+        ],
+        [
+          194,
+          193
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos16.png",
+        "x": 200,
+        "y": 91,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        201,
+        92,
+        230,
+        116
+      ]
+    },
+    {
+      "id": "hero.positions.pos16_1",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 510,
+      "y": 360,
+      "frame": 15,
+      "actions": {
+        "noAction": "pos15_1"
+      },
+      "eyes": [
+        [
+          172,
+          184
+        ],
+        [
+          194,
+          193
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos16.png",
+        "x": 200,
+        "y": 91,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        201,
+        92,
+        230,
+        116
+      ]
+    },
+    {
+      "id": "hero.positions.pos17",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 510,
+      "y": 260,
+      "frame": 16,
+      "actions": {
+        "left": "pos19",
+        "jump": "pos18",
+        "right": "pos16_1"
+      },
+      "eyes": [
+        [
+          60,
+          206
+        ],
+        [
+          88,
+          208
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos17.png",
+        "x": 201,
+        "y": 63,
+        "size": [
+          40,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        202,
+        64,
+        233,
+        88
+      ]
+    },
+    {
+      "id": "hero.positions.pos18",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 490,
+      "y": 190,
+      "frame": 17,
+      "actions": {
+        "noAction": "pos17",
+        "left": "pos19"
+      },
+      "eyes": [
+        [
+          97,
+          172
+        ],
+        [
+          116,
+          174
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos18.png",
+        "x": 192,
+        "y": 44,
+        "size": [
+          40,
+          24
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        193,
+        45,
+        226,
+        64
+      ]
+    },
+    {
+      "id": "hero.positions.pos19",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 420,
+      "y": 260,
+      "frame": 18,
+      "actions": {
+        "left": "pos21",
+        "jump": "pos20",
+        "right": "pos17"
+      },
+      "eyes": [
+        [
+          59,
+          190
+        ],
+        [
+          88,
+          190
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos19.png",
+        "x": 161,
+        "y": 63,
+        "size": [
+          40,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        162,
+        64,
+        194,
+        88
+      ]
+    },
+    {
+      "id": "hero.positions.pos20",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 390,
+      "y": 165,
+      "frame": 19,
+      "actions": {
+        "noAction": "pos19",
+        "left": "pos20"
+      },
+      "eyes": [
+        [
+          73,
+          224
+        ],
+        [
+          106,
+          219
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos20.png",
+        "x": 149,
+        "y": 36,
+        "size": [
+          40,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        150,
+        37,
+        183,
+        61
+      ]
+    },
+    {
+      "id": "hero.positions.pos21",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 320,
+      "y": 260,
+      "frame": 20,
+      "actions": {
+        "left": "pos22",
+        "right": "pos19"
+      },
+      "eyes": [
+        [
+          192,
+          188
+        ],
+        [
+          216,
+          188
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos21.png",
+        "x": 119,
+        "y": 63,
+        "size": [
+          40,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        120,
+        64,
+        151,
+        88
+      ]
+    },
+    {
+      "id": "hero.positions.pos22",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 180,
+      "y": 245,
+      "frame": 21,
+      "actions": {
+        "left": "pos23",
+        "right": "pos21"
+      },
+      "eyes": [
+        [
+          127,
+          208
+        ],
+        [
+          155,
+          210
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos22.png",
+        "x": 59,
+        "y": 60,
+        "size": [
+          40,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        60,
+        61,
+        93,
+        84
+      ]
+    },
+    {
+      "id": "hero.positions.pos23",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 90,
+      "y": 245,
+      "frame": 22,
+      "actions": {
+        "up": "pos24",
+        "right": "pos22"
+      },
+      "eyes": [
+        [
+          102,
+          206
+        ],
+        [
+          122,
+          206
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos23.png",
+        "x": 20,
+        "y": 62,
+        "size": [
+          40,
+          24
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        21,
+        63,
+        55,
+        83
+      ]
+    },
+    {
+      "id": "hero.positions.pos24",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 40,
+      "y": 130,
+      "frame": 23,
+      "actions": {
+        "right": "cond:pos25",
+        "down": "pos23",
+        "jump": "fight:sword"
+      },
+      "eyes": [
+        [
+          178,
+          217
+        ],
+        [
+          198,
+          220
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos24.png",
+        "x": 0,
+        "y": 25,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        1,
+        26,
+        27,
+        50
+      ]
+    },
+    {
+      "id": "hero.positions.pos25",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 200,
+      "y": 120,
+      "frame": 24,
+      "actions": {
+        "right": "cond:pos26",
+        "left": "pos24",
+        "jump": "fight:sword"
+      },
+      "eyes": [
+        [
+          158,
+          204
+        ],
+        [
+          180,
+          202
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos25.png",
+        "x": 67,
+        "y": 24,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        68,
+        25,
+        95,
+        48
+      ]
+    },
+    {
+      "id": "hero.positions.pos26",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 350,
+      "y": 80,
+      "frame": 25,
+      "actions": {
+        "right": "cond:pos27",
+        "left": "pos25",
+        "jump": "fight:sword"
+      },
+      "eyes": [
+        [
+          174,
+          217
+        ],
+        [
+          196,
+          215
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos26.png",
+        "x": 132,
+        "y": 16,
+        "size": [
+          40,
+          24
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        133,
+        17,
+        166,
+        37
+      ]
+    },
+    {
+      "id": "hero.positions.pos27",
+      "source": "src/scenes/objects/Hero.js",
+      "sheet": "hero",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 490,
+      "y": 95,
+      "frame": 26,
+      "actions": {
+        "right": "take:openKey",
+        "left": "pos26"
+      },
+      "eyes": [
+        [
+          106,
+          240
+        ],
+        [
+          153,
+          231
+        ]
+      ],
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/hero/pos27.png",
+        "x": 192,
+        "y": 12,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "hero",
+      "ink_bounds": [
+        193,
+        13,
+        222,
+        41
+      ]
+    },
+    {
+      "id": "enemies.bird.pos1",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 430,
+      "y": 365,
+      "frame": 11,
+      "actions": {
+        "noAction": "pos2"
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/bird/pos1.png",
+        "x": 166,
+        "y": 88,
+        "size": [
+          32,
+          16
+        ]
+      },
+      "group": "bird",
+      "ink_bounds": [
+        167,
+        89,
+        196,
+        102
+      ]
+    },
+    {
+      "id": "enemies.bird.pos2",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 350,
+      "y": 380,
+      "frame": 12,
+      "actions": {
+        "noAction": "pos3",
+        "death": [
+          "pos10"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/bird/pos2.png",
+        "x": 132,
+        "y": 93,
+        "size": [
+          40,
+          24
+        ]
+      },
+      "group": "bird",
+      "ink_bounds": [
+        133,
+        103,
+        163,
+        114
+      ]
+    },
+    {
+      "id": "enemies.bird.pos3",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 310,
+      "y": 400,
+      "frame": 13,
+      "actions": {
+        "noAction": "pos4",
+        "death": [
+          "pos9"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/bird/pos3.png",
+        "x": 115,
+        "y": 98,
+        "size": [
+          32,
+          24
+        ]
+      },
+      "group": "bird",
+      "ink_bounds": [
+        116,
+        99,
+        142,
+        116
+      ]
+    },
+    {
+      "id": "enemies.bird.pos4",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 210,
+      "y": 380,
+      "frame": 14,
+      "actions": {
+        "noAction": "pos5",
+        "death": [
+          "pos6"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/bird/pos4.png",
+        "x": 73,
+        "y": 94,
+        "size": [
+          24,
+          24
+        ]
+      },
+      "group": "bird",
+      "ink_bounds": [
+        74,
+        95,
+        96,
+        114
+      ]
+    },
+    {
+      "id": "enemies.bird.pos5",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 100,
+      "y": 380,
+      "frame": 15,
+      "actions": {
+        "noAction": "pos1"
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/bird/pos5.png",
+        "x": 26,
+        "y": 92,
+        "size": [
+          32,
+          16
+        ]
+      },
+      "group": "bird",
+      "ink_bounds": [
+        27,
+        93,
+        57,
+        105
+      ]
+    },
+    {
+      "id": "enemies.monkey.left",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 110,
+      "y": 130,
+      "frame": 20,
+      "actions": {},
+      "render_scale": [
+        0.9,
+        1.25
+      ],
+      "render_anchor": [
+        110,
+        180.75
+      ],
+      "eyes": [
+        [
+          149,
+          196
+        ],
+        [
+          194,
+          190
+        ]
+      ],
+      "ink_lines": [
+        [
+          [
+            129,
+            243
+          ],
+          [
+            233,
+            226
+          ]
+        ],
+        [
+          [
+            133,
+            274
+          ],
+          [
+            209,
+            274
+          ]
+        ]
+      ],
+      "ink_threshold": 110,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/monkey/left.png",
+        "x": 32,
+        "y": 25,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "monkey",
+      "ink_bounds": [
+        33,
+        26,
+        62,
+        51
+      ]
+    },
+    {
+      "id": "enemies.monkey.middle",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 265,
+      "y": 100,
+      "frame": 21,
+      "actions": {},
+      "render_scale": [
+        0.9,
+        1.25
+      ],
+      "render_anchor": [
+        265,
+        149.75
+      ],
+      "eyes": [
+        [
+          90,
+          203
+        ],
+        [
+          127,
+          198
+        ]
+      ],
+      "ink_lines": [
+        [
+          [
+            72,
+            241
+          ],
+          [
+            176,
+            239
+          ]
+        ],
+        [
+          [
+            109,
+            263
+          ],
+          [
+            194,
+            263
+          ]
+        ]
+      ],
+      "ink_threshold": 110,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/monkey/middle.png",
+        "x": 97,
+        "y": 19,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "monkey",
+      "ink_bounds": [
+        98,
+        20,
+        129,
+        43
+      ]
+    },
+    {
+      "id": "enemies.monkey.right",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 420,
+      "y": 55,
+      "frame": 22,
+      "actions": {},
+      "render_scale": [
+        0.9,
+        1.25
+      ],
+      "render_anchor": [
+        420,
+        103.75
+      ],
+      "eyes": [
+        [
+          137,
+          224
+        ],
+        [
+          176,
+          220
+        ]
+      ],
+      "ink_lines": [
+        [
+          [
+            111,
+            256
+          ],
+          [
+            204,
+            247
+          ]
+        ],
+        [
+          [
+            135,
+            278
+          ],
+          [
+            190,
+            278
+          ]
+        ]
+      ],
+      "ink_threshold": 110,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/monkey/right.png",
+        "x": 164,
+        "y": 7,
+        "size": [
+          32,
+          24
+        ]
+      },
+      "group": "monkey",
+      "ink_bounds": [
+        165,
+        8,
+        194,
+        29
+      ]
+    },
+    {
+      "id": "enemies.monkeyArm.leftTake",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 160,
+      "y": 135,
+      "frame": 34,
+      "actions": {},
+      "render_scale": [
+        0.9,
+        1.25
+      ],
+      "render_anchor": [
+        110,
+        180.75
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/monkey_arms/leftTake.png",
+        "x": 51,
+        "y": 17,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "monkey_arms",
+      "ink_bounds": [
+        51,
+        18,
+        59,
+        28
+      ]
+    },
+    {
+      "id": "enemies.monkeyArm.leftDrop",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 184,
+      "y": 175,
+      "frame": 33,
+      "actions": {},
+      "render_scale": [
+        0.9,
+        1.25
+      ],
+      "render_anchor": [
+        110,
+        180.75
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/monkey_arms/leftDrop.png",
+        "x": 60,
+        "y": 31,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "monkey_arms",
+      "ink_bounds": [
+        61,
+        32,
+        69,
+        40
+      ]
+    },
+    {
+      "id": "enemies.monkeyArm.leftPunch",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 105,
+      "y": 150,
+      "frame": 35,
+      "actions": {},
+      "render_scale": [
+        0.9,
+        1.25
+      ],
+      "render_anchor": [
+        110,
+        180.75
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/monkey_arms/leftPunch.png",
+        "x": 31,
+        "y": 23,
+        "size": [
+          24,
+          16
+        ]
+      },
+      "group": "monkey_arms",
+      "ink_bounds": [
+        32,
+        24,
+        47,
+        31
+      ]
+    },
+    {
+      "id": "enemies.monkeyArm.middlePunch",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 250,
+      "y": 125,
+      "frame": 35,
+      "actions": {},
+      "render_scale": [
+        0.9,
+        1.25
+      ],
+      "render_anchor": [
+        265,
+        149.75
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/monkey_arms/leftPunch.png",
+        "x": 93,
+        "y": 17,
+        "size": [
+          24,
+          16
+        ]
+      },
+      "group": "monkey_arms",
+      "ink_bounds": [
+        94,
+        18,
+        109,
+        25
+      ]
+    },
+    {
+      "id": "enemies.monkeyArm.middleDrop",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 322,
+      "y": 145,
+      "frame": 33,
+      "actions": {},
+      "render_scale": [
+        0.9,
+        1.25
+      ],
+      "render_anchor": [
+        265,
+        149.75
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/monkey_arms/leftDrop.png",
+        "x": 120,
+        "y": 23,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "monkey_arms",
+      "ink_bounds": [
+        121,
+        24,
+        129,
+        32
+      ]
+    },
+    {
+      "id": "enemies.monkeyArm.middleTake",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 300,
+      "y": 110,
+      "frame": 34,
+      "actions": {},
+      "render_scale": [
+        0.9,
+        1.25
+      ],
+      "render_anchor": [
+        265,
+        149.75
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/monkey_arms/leftTake.png",
+        "x": 112,
+        "y": 10,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "monkey_arms",
+      "ink_bounds": [
+        112,
+        11,
+        120,
+        21
+      ]
+    },
+    {
+      "id": "enemies.monkeyArm.rightPunch",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.3,
+      "rotate": 0,
+      "x": 435,
+      "y": 100,
+      "frame": 42,
+      "actions": {
+        "noAction": "right_1"
+      },
+      "render_scale": [
+        0.9,
+        1.25
+      ],
+      "render_anchor": [
+        420,
+        103.75
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/monkey_arms/rightPunch.png",
+        "x": 166,
+        "y": 6,
+        "size": [
+          16,
+          8
+        ]
+      },
+      "group": "monkey_arms",
+      "ink_bounds": [
+        167,
+        7,
+        181,
+        13
+      ]
+    },
+    {
+      "id": "enemies.monkeyArm.rightAngry",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.3,
+      "rotate": 0,
+      "x": 465,
+      "y": 70,
+      "frame": 41,
+      "actions": {
+        "noAction": "right_2"
+      },
+      "render_scale": [
+        0.9,
+        1
+      ],
+      "render_anchor": [
+        420,
+        103.75
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/monkey_arms/rightAngry.png",
+        "x": 180,
+        "y": 4,
+        "size": [
+          16,
+          8
+        ]
+      },
+      "group": "monkey_arms",
+      "ink_bounds": [
+        181,
+        5,
+        193,
+        9
+      ]
+    },
+    {
+      "id": "enemies.monkeyArm.rightTake",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.3,
+      "rotate": 0,
+      "x": 470,
+      "y": 82,
+      "frame": 43,
+      "actions": {
+        "noAction": "right"
+      },
+      "render_scale": [
+        0.9,
+        1.25
+      ],
+      "render_anchor": [
+        420,
+        103.75
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/monkey_arms/rightTake.png",
+        "x": 180,
+        "y": 0,
+        "size": [
+          16,
+          8
+        ]
+      },
+      "group": "monkey_arms",
+      "ink_bounds": [
+        181,
+        0,
+        188,
+        6
+      ]
+    },
+    {
+      "id": "enemies.ball.hBtopScreenFallsMiddle1",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 285,
+      "y": 230,
+      "frame": 39,
+      "actions": {
+        "noAction": [
+          "hBtopScreenFallsMiddle2"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+        "x": 105,
+        "y": 49,
+        "size": [
+          24,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        106,
+        50,
+        122,
+        59
+      ]
+    },
+    {
+      "id": "enemies.ball.hBtopScreenFallsMiddle2",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 285,
+      "y": 280,
+      "frame": 37,
+      "actions": {
+        "noAction": [
+          "hBdownScreenTop"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 106,
+        "y": 65,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        107,
+        66,
+        121,
+        73
+      ]
+    },
+    {
+      "id": "enemies.ball.hBdownScreenTop",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 190,
+      "y": 380,
+      "frame": 37,
+      "actions": {
+        "noAction": [
+          "hBdownScreenMiddle"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 65,
+        "y": 93,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        66,
+        94,
+        80,
+        101
+      ]
+    },
+    {
+      "id": "enemies.ball.hBdownScreenMiddle",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 170,
+      "y": 480,
+      "frame": 37,
+      "actions": {
+        "noAction": [
+          "hBdownScreenCloseToKey"
+        ],
+        "death": [
+          "pos4"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 57,
+        "y": 121,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        58,
+        122,
+        72,
+        129
+      ]
+    },
+    {
+      "id": "enemies.ball.hBdownScreenCloseToKey",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 120,
+      "y": 610,
+      "frame": 37,
+      "actions": {
+        "noAction": [
+          ""
+        ],
+        "death": [
+          "pos2"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 35,
+        "y": 158,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        36,
+        159,
+        50,
+        166
+      ]
+    },
+    {
+      "id": "enemies.ball.hBtopScreenFallsLeft",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 170,
+      "y": 250,
+      "frame": 39,
+      "actions": {
+        "noAction": [
+          "hBtopScreenFallsLeftFloor"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+        "x": 56,
+        "y": 55,
+        "size": [
+          24,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        57,
+        56,
+        73,
+        65
+      ]
+    },
+    {
+      "id": "enemies.ball.hBtopScreenFallsLeftFloor",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 145,
+      "y": 320,
+      "frame": 37,
+      "actions": {
+        "noAction": [
+          "hBtopScreenOverSkull"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 46,
+        "y": 76,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        47,
+        77,
+        61,
+        84
+      ]
+    },
+    {
+      "id": "enemies.ball.hBtopScreenOverSkull",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 45,
+      "y": 260,
+      "frame": 39,
+      "actions": {
+        "noAction": [
+          ""
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+        "x": 2,
+        "y": 58,
+        "size": [
+          24,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        3,
+        59,
+        19,
+        68
+      ]
+    },
+    {
+      "id": "enemies.ball.hTtopScreenRight3",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 580,
+      "y": 340,
+      "frame": 37,
+      "actions": {
+        "noAction": [
+          ""
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 231,
+        "y": 82,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        232,
+        83,
+        246,
+        90
+      ]
+    },
+    {
+      "id": "enemies.ball.hTtopScreenRight2",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 480,
+      "y": 340,
+      "frame": 37,
+      "actions": {
+        "noAction": [
+          "hTtopScreenRight3"
+        ],
+        "death": [
+          "pos17"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 189,
+        "y": 82,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        190,
+        83,
+        204,
+        90
+      ]
+    },
+    {
+      "id": "enemies.ball.hTtopScreenRight1",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 385,
+      "y": 330,
+      "frame": 37,
+      "actions": {
+        "noAction": [
+          "hTtopScreenRight2"
+        ],
+        "death": [
+          "pos19"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 148,
+        "y": 79,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        149,
+        80,
+        163,
+        87
+      ]
+    },
+    {
+      "id": "enemies.ball.hTtopScreenRight0",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 290,
+      "y": 320,
+      "frame": 39,
+      "actions": {
+        "noAction": [
+          "hTtopScreenLeft1",
+          "hTtopScreenRight1"
+        ],
+        "death": [
+          "pos21"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+        "x": 107,
+        "y": 75,
+        "size": [
+          24,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        108,
+        76,
+        124,
+        85
+      ]
+    },
+    {
+      "id": "enemies.ball.hTtopScreenFallsMiddle1",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 285,
+      "y": 230,
+      "frame": 39,
+      "actions": {
+        "noAction": [
+          "hTtopScreenFallsMiddle2"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+        "x": 105,
+        "y": 49,
+        "size": [
+          24,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        106,
+        50,
+        122,
+        59
+      ]
+    },
+    {
+      "id": "enemies.ball.hTtopScreenFallsMiddle2",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 285,
+      "y": 280,
+      "frame": 37,
+      "actions": {
+        "noAction": [
+          "hTtopScreenRight0"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 106,
+        "y": 65,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        107,
+        66,
+        121,
+        73
+      ]
+    },
+    {
+      "id": "enemies.ball.hTtopScreenLeft1",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 255,
+      "y": 310,
+      "frame": 37,
+      "actions": {
+        "noAction": [
+          "hTtopScreenLeft2"
+        ],
+        "death": [
+          "pos22"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 93,
+        "y": 73,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        94,
+        74,
+        108,
+        81
+      ]
+    },
+    {
+      "id": "enemies.ball.hTtopScreenLeft2",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 145,
+      "y": 320,
+      "frame": 37,
+      "actions": {
+        "noAction": [
+          "hTtopScreenOverSkull"
+        ],
+        "death": [
+          "pos23"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle2.png",
+        "x": 46,
+        "y": 76,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        47,
+        77,
+        61,
+        84
+      ]
+    },
+    {
+      "id": "enemies.ball.hTtopScreenFallsLeft",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 170,
+      "y": 250,
+      "frame": 39,
+      "actions": {
+        "noAction": [
+          "hTtopScreenLeft2"
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+        "x": 56,
+        "y": 55,
+        "size": [
+          24,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        57,
+        56,
+        73,
+        65
+      ]
+    },
+    {
+      "id": "enemies.ball.hTtopScreenOverSkull",
+      "source": "src/scenes/objects/Enemies.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 45,
+      "y": 260,
+      "frame": 39,
+      "actions": {
+        "noAction": [
+          ""
+        ]
+      },
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/balls/hBtopScreenFallsMiddle1.png",
+        "x": 2,
+        "y": 58,
+        "size": [
+          24,
+          16
+        ]
+      },
+      "group": "balls",
+      "ink_bounds": [
+        3,
+        59,
+        19,
+        68
+      ]
+    },
+    {
+      "id": "statics.snake",
+      "source": "src/scenes/objects/Statics.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 220,
+      "y": 620,
+      "frame": 2,
+      "visible": true,
+      "actions": {},
+      "name": "snake",
+      "render_scale": [
+        1,
+        1.25
+      ],
+      "anchor": "feet",
+      "ink_threshold": 64,
+      "paper_points": [
+        [
+          164,
+          38
+        ],
+        [
+          181,
+          43
+        ]
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/statics/snake.png",
+        "x": 79,
+        "y": 157,
+        "size": [
+          32,
+          24
+        ]
+      },
+      "group": "statics",
+      "ink_bounds": [
+        79,
+        158,
+        103,
+        174
+      ]
+    },
+    {
+      "id": "statics.dog",
+      "source": "src/scenes/objects/Statics.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 340,
+      "y": 620,
+      "frame": 3,
+      "visible": true,
+      "actions": {},
+      "name": "dog",
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/statics/dog.png",
+        "x": 129,
+        "y": 161,
+        "size": [
+          24,
+          16
+        ]
+      },
+      "group": "statics",
+      "ink_bounds": [
+        130,
+        162,
+        146,
+        176
+      ]
+    },
+    {
+      "id": "statics.platform",
+      "source": "src/scenes/objects/Statics.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 315,
+      "y": 535,
+      "frame": 6,
+      "visible": true,
+      "actions": {},
+      "name": "platform",
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/statics/platform.png",
+        "x": 117,
+        "y": 137,
+        "size": [
+          24,
+          8
+        ]
+      },
+      "group": "statics",
+      "ink_bounds": [
+        118,
+        138,
+        137,
+        142
+      ]
+    },
+    {
+      "id": "statics.platform2.pos1",
+      "source": "src/scenes/objects/Statics.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 395,
+      "y": 535,
+      "frame": 4,
+      "visible": true,
+      "actions": {
+        "noAction": "pos2"
+      },
+      "name": "platform_phase_1",
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/statics/platform_phase_1.png",
+        "x": 153,
+        "y": 137,
+        "size": [
+          16,
+          8
+        ]
+      },
+      "group": "statics",
+      "ink_bounds": [
+        154,
+        138,
+        166,
+        142
+      ]
+    },
+    {
+      "id": "statics.platform2.pos2",
+      "source": "src/scenes/objects/Statics.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 425,
+      "y": 555,
+      "frame": 5,
+      "actions": {
+        "noAction": "pos1"
+      },
+      "name": "platform_phase_2",
+      "initially_visible": false,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/statics/platform_phase_2.png",
+        "x": 165,
+        "y": 142,
+        "size": [
+          16,
+          8
+        ]
+      },
+      "group": "statics",
+      "ink_bounds": [
+        166,
+        143,
+        176,
+        146
+      ]
+    },
+    {
+      "id": "statics.friend",
+      "source": "src/scenes/objects/Statics.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 550,
+      "y": 525,
+      "frame": 7,
+      "visible": true,
+      "actions": {},
+      "name": "friend",
+      "ink_threshold": 48,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/statics/friend.png",
+        "x": 218,
+        "y": 133,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "statics",
+      "ink_bounds": [
+        219,
+        134,
+        248,
+        163
+      ]
+    },
+    {
+      "id": "statics.friendPlatform.pos1",
+      "source": "src/scenes/objects/Statics.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 520,
+      "y": 610,
+      "frame": 8,
+      "visible": false,
+      "actions": {},
+      "name": "friend_platform_extended",
+      "initially_visible": false,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/statics/friend_platform_extended.png",
+        "x": 205,
+        "y": 157,
+        "size": [
+          24,
+          8
+        ]
+      },
+      "group": "statics",
+      "ink_bounds": [
+        206,
+        158,
+        222,
+        163
+      ]
+    },
+    {
+      "id": "statics.friendPlatform.pos2",
+      "source": "src/scenes/objects/Statics.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 510,
+      "y": 595,
+      "frame": 9,
+      "visible": true,
+      "actions": {},
+      "name": "friend_platform_rest",
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/statics/friend_platform_rest.png",
+        "x": 201,
+        "y": 153,
+        "size": [
+          24,
+          8
+        ]
+      },
+      "group": "statics",
+      "ink_bounds": [
+        202,
+        154,
+        222,
+        158
+      ]
+    },
+    {
+      "id": "statics.objects.key",
+      "source": "src/scenes/objects/Statics.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 170,
+      "y": 650,
+      "frame": 0,
+      "visible": true,
+      "actions": {},
+      "name": "key",
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/statics/key.png",
+        "x": 57,
+        "y": 170,
+        "size": [
+          24,
+          24
+        ]
+      },
+      "group": "statics",
+      "ink_bounds": [
+        58,
+        171,
+        75,
+        188
+      ]
+    },
+    {
+      "id": "statics.objects.sword",
+      "source": "src/scenes/objects/Statics.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 580,
+      "y": 380,
+      "frame": 10,
+      "visible": true,
+      "actions": {},
+      "name": "sword",
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/statics/sword.png",
+        "x": 230,
+        "y": 92,
+        "size": [
+          16,
+          32
+        ]
+      },
+      "group": "statics",
+      "ink_bounds": [
+        231,
+        93,
+        241,
+        117
+      ]
+    },
+    {
+      "id": "statics.objects.keyOnLock",
+      "source": "src/scenes/objects/Statics.js",
+      "sheet": "others",
+      "scale": 0.2,
+      "rotate": 0,
+      "x": 540,
+      "y": 110,
+      "frame": 1,
+      "actions": {},
+      "name": "key_on_lock",
+      "initially_visible": false,
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/statics/key_on_lock.png",
+        "x": 218,
+        "y": 21,
+        "size": [
+          16,
+          16
+        ]
+      },
+      "group": "statics",
+      "ink_bounds": [
+        219,
+        22,
+        233,
+        33
+      ]
+    },
+    {
+      "id": "statics.skull",
+      "source": "src/scenes/objects/Statics.js",
+      "sheet": "others",
+      "scale": 0.3,
+      "rotate": 0,
+      "x": 48,
+      "y": 295,
+      "frame": 16,
+      "visible": true,
+      "actions": {},
+      "name": "skull",
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/statics/skull.png",
+        "x": 2,
+        "y": 69,
+        "size": [
+          24,
+          16
+        ]
+      },
+      "group": "statics",
+      "ink_bounds": [
+        3,
+        70,
+        20,
+        83
+      ]
+    },
+    {
+      "id": "princess.positions.pos1",
+      "source": "src/scenes/objects/Princess.js",
+      "sheet": "others",
+      "scale": 0.3,
+      "rotate": 0,
+      "x": 540,
+      "y": 65,
+      "frame": 18,
+      "visible": true,
+      "actions": {},
+      "render_scale": [
+        0.85,
+        1.3
+      ],
+      "render_anchor": [
+        540.0,
+        6.200000000000003
+      ],
+      "eyes": [
+        [
+          145,
+          134
+        ],
+        [
+          173,
+          137
+        ]
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/princess/pos1.png",
+        "x": 212,
+        "y": 2,
+        "size": [
+          32,
+          24
+        ]
+      },
+      "group": "princess",
+      "ink_bounds": [
+        214,
+        3,
+        241,
+        23
+      ]
+    },
+    {
+      "id": "princess.positions.pos2",
+      "source": "src/scenes/objects/Princess.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 557,
+      "y": 115,
+      "frame": 19,
+      "actions": {},
+      "render_scale": [
+        0.85,
+        1.3
+      ],
+      "render_anchor": [
+        557.0,
+        163.25
+      ],
+      "eyes": [
+        [
+          147,
+          207
+        ],
+        [
+          171,
+          210
+        ]
+      ],
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/princess/pos2.png",
+        "x": 222,
+        "y": 19,
+        "size": [
+          32,
+          32
+        ]
+      },
+      "group": "princess",
+      "ink_bounds": [
+        223,
+        20,
+        252,
+        46
+      ]
+    },
+    {
+      "id": "princess.locks.lock1",
+      "source": "src/scenes/objects/Princess.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 530,
+      "y": 70,
+      "frame": 17,
+      "visible": true,
+      "actions": {},
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/locks/lock1.png",
+        "x": 209,
+        "y": 5,
+        "size": [
+          16,
+          8
+        ]
+      },
+      "group": "locks",
+      "ink_bounds": [
+        210,
+        6,
+        219,
+        11
+      ]
+    },
+    {
+      "id": "princess.locks.lock2",
+      "source": "src/scenes/objects/Princess.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 610,
+      "y": 65,
+      "frame": 17,
+      "visible": true,
+      "actions": {},
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/locks/lock1.png",
+        "x": 243,
+        "y": 4,
+        "size": [
+          16,
+          8
+        ]
+      },
+      "group": "locks",
+      "ink_bounds": [
+        244,
+        5,
+        253,
+        10
+      ]
+    },
+    {
+      "id": "princess.locks.lock3",
+      "source": "src/scenes/objects/Princess.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 535,
+      "y": 105,
+      "frame": 17,
+      "visible": true,
+      "actions": {},
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/locks/lock1.png",
+        "x": 211,
+        "y": 15,
+        "size": [
+          16,
+          8
+        ]
+      },
+      "group": "locks",
+      "ink_bounds": [
+        212,
+        16,
+        221,
+        21
+      ]
+    },
+    {
+      "id": "princess.locks.lock4",
+      "source": "src/scenes/objects/Princess.js",
+      "sheet": "others",
+      "scale": 0.25,
+      "rotate": 0,
+      "x": 610,
+      "y": 95,
+      "frame": 17,
+      "visible": true,
+      "actions": {},
+      "screen_offset": [
+        0,
+        0
+      ],
+      "native_art": {
+        "file": "sprites/locks/lock1.png",
+        "x": 243,
+        "y": 12,
+        "size": [
+          16,
+          8
+        ]
+      },
+      "group": "locks",
+      "ink_bounds": [
+        244,
+        13,
+        253,
+        18
+      ]
+    }
+  ]
+}
